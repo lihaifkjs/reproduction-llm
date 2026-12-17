@@ -260,7 +260,8 @@ def _masked_ce(logits, y, prompt_len):
 
 def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
           grad_accum=64, steps=None, cfg=None, log_path="DMC/004_dmc.log",
-          resume=False, mode="causal", target_cr=4.0, grad_checkpoint=True):
+          ckpt_path="checkpoints/dmc.ckpt", resume=False, mode="causal",
+          target_cr=4.0, grad_checkpoint=True):
     """在 uint16 token 文件上训练 DMCModel（CE + ℓ_CR）。"""
     import logging
     from contextlib import nullcontext
@@ -308,7 +309,7 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
     total_steps = steps or len(train_tokens) // (micro_batch * grad_accum * seq_len)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, total_steps, eta_min=3e-5)
     vx, vy = get_batch(val_tokens, micro_batch, np.random.default_rng(0))
-    out = Path("checkpoints/dmc.ckpt")
+    out = Path(ckpt_path)
     out.parent.mkdir(parents=True, exist_ok=True)
 
     def save_checkpoint(step):
@@ -391,9 +392,7 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
 
 
 if __name__ == "__main__":
-    import os
-
     here = Path(__file__).resolve().parent
-    os.chdir(here)
     train(data_path=str(here.parent / "data" / "tokens_for_pretrain.bin"),
-          log_path=str(here / "004_dmc.log"))
+          log_path=str(here / "004_dmc.log"),
+          ckpt_path=str(here / "checkpoints" / "dmc.ckpt"))

@@ -53,12 +53,10 @@ class MQAModel(NaiveTransformerModel):
 
 
 if __name__ == "__main__":
-    import os
-
     import base
 
     here = Path(__file__).resolve().parent
-    os.chdir(here)
     base.NaiveTransformerModel = MQAModel
     base.train(data_path=str(here.parent / "data" / "tokens_for_pretrain.bin"),
-               log_path="006_mqa.log")
+               log_path=str(here / "006_mqa.log"),
+               ckpt_path=str(here / "checkpoints" / "pretrain.ckpt"))

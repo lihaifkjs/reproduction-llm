@@ -124,7 +124,8 @@ class NaiveTransformerModel(nn.Module):
 
 def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
           grad_accum=64, steps=None, cfg=None,
-          log_path="logs/001_base_NaiveTransformerModel.log", resume=False):
+          log_path="logs/001_base_NaiveTransformerModel.log",
+          ckpt_path="checkpoints/pretrain.ckpt", resume=False):
     """在 uint16 token 文件上预训练 NaiveTransformerModel。"""
     import logging
     from contextlib import nullcontext
@@ -173,7 +174,7 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
     total_steps = steps or len(train_tokens) // (micro_batch * grad_accum * seq_len)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, total_steps, eta_min=3e-5)
     vx, vy = get_batch(val_tokens, micro_batch, np.random.default_rng(0))
-    out = Path("checkpoints/pretrain.ckpt")
+    out = Path(ckpt_path)
     out.parent.mkdir(parents=True, exist_ok=True)
 
     def save_checkpoint(step):
