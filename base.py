@@ -21,6 +21,7 @@ class ModelConfig:
     max_seq_len: int = 1024
     norm_eps: float = 1e-5
     tie_weights: bool = True
+    pos_encoding: str = "sinusoidal"
 
     @property
     def head_dim(self):
@@ -101,12 +102,17 @@ class Block(nn.Module):
 class NaiveTransformerModel(nn.Module):
     def __init__(self, cfg):
         super().__init__()
-        from SinPositionEncoding.SinusoidalPositionEncoding import (
-            SinusoidalPositionEncoding,
-        )
         self.cfg = cfg
         self.embed_tokens = nn.Embedding(cfg.vocab_size, cfg.d_model)
-        self.pos_enc = SinusoidalPositionEncoding(cfg.max_seq_len, cfg.d_model)
+        if cfg.pos_encoding == "sinusoidal":
+            from SinPositionEncoding.SinusoidalPositionEncoding import (
+                SinusoidalPositionEncoding,
+            )
+            self.pos_enc = SinusoidalPositionEncoding(cfg.max_seq_len, cfg.d_model)
+        elif cfg.pos_encoding == "learned":
+            self.pos_enc = LearnedPositionEncoding(cfg.max_seq_len, cfg.d_model)
+        else:
+            raise ValueError(f"未知位置编码: {cfg.pos_encoding}")
         self.blocks = nn.ModuleList(Block(cfg) for _ in range(cfg.n_layers))
         self.norm = nn.LayerNorm(cfg.d_model, eps=cfg.norm_eps)
         self.lm_head = nn.Linear(cfg.d_model, cfg.vocab_size, bias=False)

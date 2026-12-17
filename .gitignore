@@ -4,3 +4,7 @@ data/
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Training outputs
+logs/
+checkpoints/
