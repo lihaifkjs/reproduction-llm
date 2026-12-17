@@ -38,7 +38,12 @@ class SinusoidalModel(NaiveTransformerModel):
 
 
 if __name__ == "__main__":
+    import os
+
     import base
 
+    here = Path(__file__).resolve().parent
+    os.chdir(here)
     base.NaiveTransformerModel = SinusoidalModel
-    base.train(log_path="SinPositionEncoding/002_sinPositionEncoding.log")
+    base.train(data_path=str(here.parent / "data" / "tokens_for_pretrain.bin"),
+               log_path="002_sinPositionEncoding.log")

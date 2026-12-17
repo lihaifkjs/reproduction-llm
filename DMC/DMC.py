@@ -391,4 +391,9 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
 
 
 if __name__ == "__main__":
-    train()
+    import os
+
+    here = Path(__file__).resolve().parent
+    os.chdir(here)
+    train(data_path=str(here.parent / "data" / "tokens_for_pretrain.bin"),
+          log_path=str(here / "004_dmc.log"))

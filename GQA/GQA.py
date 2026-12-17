@@ -66,7 +66,12 @@ class GQAModel(NaiveTransformerModel):
 
 
 if __name__ == "__main__":
+    import os
+
     import base
 
+    here = Path(__file__).resolve().parent
+    os.chdir(here)
     base.NaiveTransformerModel = GQAModel
-    base.train(cfg=GQAConfig(max_seq_len=1024), log_path="GQA/005_gqa.log")
+    base.train(data_path=str(here.parent / "data" / "tokens_for_pretrain.bin"),
+               cfg=GQAConfig(max_seq_len=1024), log_path="005_gqa.log")
