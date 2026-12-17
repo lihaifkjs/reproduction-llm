@@ -19,6 +19,7 @@ class ModelConfig:
     n_heads: int = 12
     ffn_hidden: int = 3072            # 4 × d_model
     max_seq_len: int = 1024
+    rope_theta: float = 10000.0
     norm_eps: float = 1e-5
     tie_weights: bool = True
     pos_encoding: str = "sinusoidal"
@@ -60,12 +61,20 @@ class Attention(nn.Module):
         self.k_proj = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
         self.v_proj = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
         self.o_proj = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
+        self.rope = None
+        if cfg.pos_encoding == "rope":
+            from RoPE.RoPE import RoPE
+
+            self.rope = RoPE(cfg.max_seq_len, cfg.head_dim, cfg.rope_theta)
 
     def forward(self, x):
         B, T, _ = x.shape
         q = self.q_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
         k = self.k_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
         v = self.v_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
+        if self.rope is not None:
+            q = self.rope(q)
+            k = self.rope(k)
         y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
         y = y.transpose(1, 2).reshape(B, T, -1)
         return self.o_proj(y)
@@ -111,6 +120,8 @@ class NaiveTransformerModel(nn.Module):
             self.pos_enc = SinusoidalPositionEncoding(cfg.max_seq_len, cfg.d_model)
         elif cfg.pos_encoding == "learned":
             self.pos_enc = LearnedPositionEncoding(cfg.max_seq_len, cfg.d_model)
+        elif cfg.pos_encoding == "rope":
+            self.pos_enc = None
         else:
             raise ValueError(f"未知位置编码: {cfg.pos_encoding}")
         self.blocks = nn.ModuleList(Block(cfg) for _ in range(cfg.n_layers))
@@ -133,7 +144,8 @@ class NaiveTransformerModel(nn.Module):
         if input_ids.shape[1] > self.cfg.max_seq_len:
             raise ValueError(f"序列长度 {input_ids.shape[1]} 超过 max_seq_len={self.cfg.max_seq_len}")
         x = self.embed_tokens(input_ids)
-        x = self.pos_enc(x)
+        if self.pos_enc is not None:
+            x = self.pos_enc(x)
         for block in self.blocks:
             x = block(x)
         x = self.norm(x)
