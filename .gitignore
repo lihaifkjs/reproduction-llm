@@ -1,0 +1,6 @@
+# Large local datasets (not versioned)
+data/
+
+# Python bytecode
+__pycache__/
+*.pyc
