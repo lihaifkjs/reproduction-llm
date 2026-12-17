@@ -1,9 +1,15 @@
-"""RoPE 旋转位置编码：作用于 attention 的 Q/K，可直接运行训练。"""
+"""RoPE 旋转位置编码及模型变体：继承 base.py 的 Attention/Block/NaiveTransformerModel。"""
 import sys
 from pathlib import Path
 
 import torch
 import torch.nn as nn
+import torch.nn.functional as F
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from base import Attention, Block, NaiveTransformerModel
 
 
 class RoPE(nn.Module):
@@ -27,8 +33,49 @@ class RoPE(nn.Module):
         return torch.cat([x1 * cos - x2 * sin, x1 * sin + x2 * cos], dim=-1)
 
 
-if __name__ == "__main__":
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-    from base import ModelConfig, train
+class RoPEAttention(Attention):
+    """在 base 的注意力上对 Q/K 施加 RoPE。"""
 
-    train(cfg=ModelConfig(pos_encoding="rope"), log_path="RoPE/003_rope.log")
+    def __init__(self, cfg):
+        super().__init__(cfg)
+        self.rope = RoPE(cfg.max_seq_len, cfg.head_dim)
+
+    def forward(self, x):
+        B, T, _ = x.shape
+        q = self.q_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
+        k = self.k_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
+        v = self.v_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
+        q = self.rope(q)
+        k = self.rope(k)
+        y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
+        y = y.transpose(1, 2).reshape(B, T, -1)
+        return self.o_proj(y)
+
+
+class RoPEBlock(Block):
+    """把 base 的注意力换成 RoPEAttention。"""
+
+    def __init__(self, cfg):
+        super().__init__(cfg)
+        self.attn = RoPEAttention(cfg)
+
+
+class RoPEModel(NaiveTransformerModel):
+    """把 base 模型的注意力换成 RoPEAttention，不使用加性位置编码。"""
+
+    def __init__(self, cfg):
+        super().__init__(cfg)
+        self.pos_enc = nn.Identity()
+        self.blocks = nn.ModuleList(RoPEBlock(cfg) for _ in range(cfg.n_layers))
+        scaled_std = 0.02 / (2 * cfg.n_layers) ** 0.5
+        for block in self.blocks:
+            block.apply(self._init_weights)
+            nn.init.normal_(block.attn.o_proj.weight, mean=0.0, std=scaled_std)
+            nn.init.normal_(block.mlp.fc2.weight, mean=0.0, std=scaled_std)
+
+
+if __name__ == "__main__":
+    import base
+
+    base.NaiveTransformerModel = RoPEModel
+    base.train(log_path="RoPE/003_rope.log")

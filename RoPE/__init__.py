@@ -1,3 +1,3 @@
-from .RoPE import RoPE
+from .RoPE import RoPE, RoPEModel
 
-__all__ = ["RoPE"]
+__all__ = ["RoPE", "RoPEModel"]

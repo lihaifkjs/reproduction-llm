@@ -1,6 +1,6 @@
 """极简 decoder-only Transformer（NaiveTransformerModel）。
 
-LayerNorm + 正弦位置编码 + ReLU FFN + 因果自注意力。
+LayerNorm + 可学习位置编码 + ReLU FFN + 因果自注意力。
 张量形状约定：B=batch, T=序列长, C=通道维(模型宽度), V=词表大小。
 """
 import math
@@ -19,30 +19,19 @@ class ModelConfig:
     n_heads: int = 12
     ffn_hidden: int = 3072            # 4 × d_model
     max_seq_len: int = 1024
-    rope_theta: float = 10000.0
     norm_eps: float = 1e-5
     tie_weights: bool = True
-    pos_encoding: str = "sinusoidal"
 
     @property
     def head_dim(self):
         return self.d_model // self.n_heads
 
 
-class PositionEncoding(nn.Module):
-    """位置编码基类：输入 [B, T, C]，输出叠加位置信息后的 [B, T, C]。"""
-
-    def __init__(self, max_len, d_model):
-        super().__init__()
-        self.max_len = max_len
-        self.d_model = d_model
-
-
-class LearnedPositionEncoding(PositionEncoding):
+class LearnedPositionEncoding(nn.Module):
     """可学习的绝对位置编码：每个位置一个可训练向量，与 token embedding 相加。"""
 
     def __init__(self, max_len, d_model):
-        super().__init__(max_len, d_model)
+        super().__init__()
         self.emb = nn.Embedding(max_len, d_model)
 
     def forward(self, x):
@@ -61,20 +50,12 @@ class Attention(nn.Module):
         self.k_proj = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
         self.v_proj = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
         self.o_proj = nn.Linear(cfg.d_model, cfg.d_model, bias=False)
-        self.rope = None
-        if cfg.pos_encoding == "rope":
-            from RoPE.RoPE import RoPE
-
-            self.rope = RoPE(cfg.max_seq_len, cfg.head_dim, cfg.rope_theta)
 
     def forward(self, x):
         B, T, _ = x.shape
         q = self.q_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
         k = self.k_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
         v = self.v_proj(x).view(B, T, self.n_heads, self.head_dim).transpose(1, 2)
-        if self.rope is not None:
-            q = self.rope(q)
-            k = self.rope(k)
         y = F.scaled_dot_product_attention(q, k, v, is_causal=True)
         y = y.transpose(1, 2).reshape(B, T, -1)
         return self.o_proj(y)
@@ -113,17 +94,7 @@ class NaiveTransformerModel(nn.Module):
         super().__init__()
         self.cfg = cfg
         self.embed_tokens = nn.Embedding(cfg.vocab_size, cfg.d_model)
-        if cfg.pos_encoding == "sinusoidal":
-            from SinPositionEncoding.SinusoidalPositionEncoding import (
-                SinusoidalPositionEncoding,
-            )
-            self.pos_enc = SinusoidalPositionEncoding(cfg.max_seq_len, cfg.d_model)
-        elif cfg.pos_encoding == "learned":
-            self.pos_enc = LearnedPositionEncoding(cfg.max_seq_len, cfg.d_model)
-        elif cfg.pos_encoding == "rope":
-            self.pos_enc = None
-        else:
-            raise ValueError(f"未知位置编码: {cfg.pos_encoding}")
+        self.pos_enc = LearnedPositionEncoding(cfg.max_seq_len, cfg.d_model)
         self.blocks = nn.ModuleList(Block(cfg) for _ in range(cfg.n_layers))
         self.norm = nn.LayerNorm(cfg.d_model, eps=cfg.norm_eps)
         self.lm_head = nn.Linear(cfg.d_model, cfg.vocab_size, bias=False)
@@ -144,8 +115,7 @@ class NaiveTransformerModel(nn.Module):
         if input_ids.shape[1] > self.cfg.max_seq_len:
             raise ValueError(f"序列长度 {input_ids.shape[1]} 超过 max_seq_len={self.cfg.max_seq_len}")
         x = self.embed_tokens(input_ids)
-        if self.pos_enc is not None:
-            x = self.pos_enc(x)
+        x = self.pos_enc(x)
         for block in self.blocks:
             x = block(x)
         x = self.norm(x)

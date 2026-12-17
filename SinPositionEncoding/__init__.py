@@ -1,3 +1,3 @@
-from .SinusoidalPositionEncoding import SinusoidalPositionEncoding
+from .SinusoidalPositionEncoding import SinusoidalModel, SinusoidalPositionEncoding
 
-__all__ = ["SinusoidalPositionEncoding"]
+__all__ = ["SinusoidalPositionEncoding", "SinusoidalModel"]
