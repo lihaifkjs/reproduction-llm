@@ -31,4 +31,4 @@ class SinusoidalPositionEncoding(PositionEncoding):
 if __name__ == "__main__":
     from base import train
 
-    train()
+    train(log_path="SinPositionEncoding/002_sinPositionEncoding.log")
