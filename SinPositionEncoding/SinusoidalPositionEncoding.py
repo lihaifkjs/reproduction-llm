@@ -1,7 +1,12 @@
-"""正弦位置编码：继承 base.py 的 PositionEncoding。"""
+"""正弦位置编码：继承 base.py 的 PositionEncoding，可直接运行训练。"""
 import math
+import sys
+from pathlib import Path
 
 import torch
+
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from base import PositionEncoding
 
@@ -21,3 +26,9 @@ class SinusoidalPositionEncoding(PositionEncoding):
 
     def forward(self, x):
         return x + self.pe[: x.size(1)]
+
+
+if __name__ == "__main__":
+    from base import train
+
+    train()
