@@ -1,9 +1,9 @@
 """RMSNorm 及模型变体：继承 base.py 的 Block/NaiveTransformerModel。
 
 文件开头为运行命令：
-    python RMSNorm/RMSNorm.py
+    python 006_RMSNorm/RMSNorm.py
 """
-# 运行命令：python RMSNorm/RMSNorm.py
+# 运行命令：python 006_RMSNorm/RMSNorm.py
 
 import sys
 from pathlib import Path

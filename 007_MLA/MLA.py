@@ -5,9 +5,9 @@ Q 可选地也做低秩压缩（q_lora_rank）。
 位置信息沿用 base 的可学习绝对位置编码，不引入 RoPE，保证相对 base 变量唯一。
 
 文件开头为运行命令：
-    python MLA/MLA.py
+    python 007_MLA/MLA.py
 """
-# 运行命令：python MLA/MLA.py
+# 运行命令：python 007_MLA/MLA.py
 
 import sys
 from dataclasses import dataclass

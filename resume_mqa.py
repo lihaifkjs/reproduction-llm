@@ -4,12 +4,13 @@ import sys
 sys.path.insert(0, r"E:\reproduction")
 
 import base
-from MQA.MQA import MQAModel
+sys.path.insert(0, r"E:\reproduction\006_MQA")
+from MQA import MQAModel
 
 base.NaiveTransformerModel = MQAModel
 base.train(
     data_path=r"E:\reproduction\data\tokens_for_pretrain.bin",
-    log_path=r"E:\reproduction\MQA\006_mqa.log",
-    ckpt_path=r"E:\reproduction\MQA\checkpoints\pretrain.ckpt",
+    log_path=r"E:\reproduction\006_MQA\006_mqa.log",
+    ckpt_path=r"E:\reproduction\006_MQA\checkpoints\pretrain.ckpt",
     resume=True,
 )

@@ -5,9 +5,9 @@ indexer 在压缩序列上做 Top-k 选择，核心注意力在“选中压缩 e
 上做因果注意力；indexer 输入 detach，用 KL 辅助损失单独训练。只替换 Attention。
 
 文件开头为运行命令：
-    python CSA/CSA.py
+    python 012_CSA/CSA.py
 """
-# 运行命令：python CSA/CSA.py
+# 运行命令：python 012_CSA/CSA.py
 
 import sys
 from dataclasses import dataclass

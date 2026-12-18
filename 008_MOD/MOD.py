@@ -6,9 +6,9 @@ top-k 个 token（k = int(T * capacity_factor)）通过该 block，其余 token
 使 router 能通过主语言模型损失端到端训练。不引入位置编码/归一化等额外变量。
 
 文件开头为运行命令：
-    python MOD/MOD.py
+    python 008_MOD/MOD.py
 """
-# 运行命令：python MOD/MOD.py
+# 运行命令：python 008_MOD/MOD.py
 
 import sys
 from dataclasses import dataclass

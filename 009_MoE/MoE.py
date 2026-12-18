@@ -5,9 +5,9 @@ MLP 专家上打分，取概率最高的 k 个专家加权求和；专家结构�
 使用标准负载均衡辅助损失，通过 base.train 中可选的 model.aux_loss 钩子加入。
 
 文件开头为运行命令：
-    python MoE/MoE.py
+    python 009_MoE/MoE.py
 """
-# 运行命令：python MoE/MoE.py
+# 运行命令：python 009_MoE/MoE.py
 
 import sys
 from dataclasses import dataclass

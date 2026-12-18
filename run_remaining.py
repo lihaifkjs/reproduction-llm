@@ -17,7 +17,7 @@ def log(msg):
 
 JOBS = [
     ("005_gqa_resume", [PY, "-u", os.path.join(ROOT, "resume_gqa.py")]),
-    ("006_mqa", [PY, "-u", os.path.join(ROOT, r"MQA\MQA.py")]),
+    ("006_mqa", [PY, "-u", os.path.join(ROOT, r"006_MQA\MQA.py")]),
 ]
 
 results = []

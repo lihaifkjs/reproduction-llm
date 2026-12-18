@@ -5,9 +5,9 @@ lightning indexer 用少量 index head 计算 ReLU 打分（key 为单头共享�
 用主注意力分布作为目标、以 KL 辅助损失单独训练 indexer。只替换 Attention。
 
 文件开头为运行命令：
-    python DSA/DSA.py
+    python 011_DSA/DSA.py
 """
-# 运行命令：python DSA/DSA.py
+# 运行命令：python 011_DSA/DSA.py
 
 import sys
 from dataclasses import dataclass

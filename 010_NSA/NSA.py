@@ -4,9 +4,9 @@
 三路输出由 token 级 sigmoid 门控加权。只替换 Attention，其余沿用 base。
 
 文件开头为运行命令：
-    python NSA/NSA.py
+    python 010_NSA/NSA.py
 """
-# 运行命令：python NSA/NSA.py
+# 运行命令：python 010_NSA/NSA.py
 
 import sys
 from dataclasses import dataclass

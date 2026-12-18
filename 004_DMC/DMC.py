@@ -259,7 +259,7 @@ def _masked_ce(logits, y, prompt_len):
 
 
 def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
-          grad_accum=64, steps=None, cfg=None, log_path="DMC/004_dmc.log",
+          grad_accum=64, steps=None, cfg=None, log_path="004_DMC/004_dmc.log",
           ckpt_path="checkpoints/dmc.ckpt", resume=False, mode="causal",
           target_cr=4.0, grad_checkpoint=True):
     """在 uint16 token 文件上训练 DMCModel（CE + ℓ_CR）。"""
