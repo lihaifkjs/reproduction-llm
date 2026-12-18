@@ -13,7 +13,5 @@ data/
 __pycache__/
 *.pyc
 
-# Training outputs
-logs/
+# Training outputs (logs are kept as records)
 checkpoints/
-*.log
