@@ -4,6 +4,7 @@ LayerNorm + 可学习位置编码 + ReLU FFN + 因果自注意力。
 张量形状约定：B=batch, T=序列长, C=通道维(模型宽度), V=词表大小。
 """
 import math
+import time
 from dataclasses import dataclass
 
 import torch
@@ -132,6 +133,7 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
     from pathlib import Path
 
     import numpy as np
+    from torch.utils.flop_counter import FlopCounterMode
 
     log_path = Path(log_path)
     log_path.parent.mkdir(parents=True, exist_ok=True)
@@ -194,21 +196,47 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
         sched.load_state_dict(ckpt["scheduler"])
         start_step = int(ckpt["step"])
         log.info("resumed from %s  step %d", out, start_step)
+
+    tokens_per_step = micro_batch * grad_accum * seq_len
+    flops_per_step = None
+    t0 = time.perf_counter()
+    logged_step = start_step
     for step in range(start_step, total_steps):
         opt.zero_grad(set_to_none=True)
-        for _ in range(grad_accum):
+        for micro in range(grad_accum):
             x, y = get_batch(train_tokens, micro_batch, rng)
-            with autocast_ctx():
-                logits = model(x)
-                loss = F.cross_entropy(logits.reshape(-1, cfg.vocab_size), y.reshape(-1))
-            (loss / grad_accum).backward()
+            measure = flops_per_step is None and micro == 0
+            counter = FlopCounterMode(display=False) if measure else nullcontext()
+            with counter:
+                with autocast_ctx():
+                    logits = model(x)
+                    loss = F.cross_entropy(logits.reshape(-1, cfg.vocab_size), y.reshape(-1))
+                    aux_loss = getattr(model, "aux_loss", None)
+                    if aux_loss is not None:
+                        loss = loss + aux_loss
+                (loss / grad_accum).backward()
+            if measure:
+                # 只测第一个 microbatch 的 fwd+bwd，再按 grad_accum 放大到整个 step
+                flops_per_step = counter.get_total_flops() * grad_accum
+                log.info("flops: %.2f MFLOPs/token (measured fwd+bwd, one microbatch)",
+                         flops_per_step / tokens_per_step / 1e6)
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
         opt.step()
         sched.step()
         if (step + 1) % 10 == 0 or step + 1 == total_steps:
+            # .item() 会触发同步，确保前面提交的 GPU 内核已完成，之后再取 wall time
+            loss_val = loss.item()
             train_acc = (logits.argmax(-1) == y).float().mean().item()
-            log.info("step %d/%d  loss %.4f  acc %.3f", step + 1, total_steps,
-                     loss.item(), train_acc)
+            elapsed = time.perf_counter() - t0
+            n_steps = step + 1 - logged_step
+            tok_per_s = n_steps * tokens_per_step / elapsed
+            step_per_s = n_steps / elapsed
+            tflops = n_steps * (flops_per_step or 0) / elapsed / 1e12
+            log.info("step %d/%d  loss %.4f  acc %.3f  tok/s %.0f  step/s %.2f  TFLOPs %.2f",
+                     step + 1, total_steps, loss_val, train_acc,
+                     tok_per_s, step_per_s, tflops)
+            logged_step = step + 1
+            t0 = time.perf_counter()
         if (step + 1) % 100 == 0 or step + 1 == total_steps:
             model.eval()
             with torch.no_grad(), autocast_ctx():
