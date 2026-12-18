@@ -19,7 +19,7 @@ def log(msg):
 
 
 JOBS = [
-    ("001_base_resume", [PY, "-u", "-c", "import base; base.train(resume=True)"]),
+    ("001_base_resume", [PY, "-u", "-c", "import sys; sys.path.insert(0, '001_base'); import base; base.train(resume=True)"]),
     ("002_sin", [PY, "-u", r"002_SinPositionEncoding\SinusoidalPositionEncoding.py"]),
     ("003_rope", [PY, "-u", r"003_RoPE\RoPE.py"]),
     ("005_gqa", [PY, "-u", r"005_GQA\GQA.py"]),

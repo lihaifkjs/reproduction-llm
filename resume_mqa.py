@@ -3,6 +3,7 @@ import sys
 
 sys.path.insert(0, r"E:\reproduction")
 
+sys.path.insert(0, r"E:\reproduction\001_base")
 import base
 sys.path.insert(0, r"E:\reproduction\006_MQA")
 from MQA import MQAModel

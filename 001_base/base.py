@@ -125,7 +125,7 @@ class NaiveTransformerModel(nn.Module):
 
 def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
           grad_accum=64, steps=None, cfg=None,
-          log_path="logs/001_base_NaiveTransformerModel.log",
+          log_path="001_base/001_base_NaiveTransformerModel.log",
           ckpt_path="checkpoints/pretrain.ckpt", resume=False):
     """在 uint16 token 文件上预训练 NaiveTransformerModel。"""
     import logging

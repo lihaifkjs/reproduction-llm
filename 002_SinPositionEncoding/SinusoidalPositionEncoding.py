@@ -7,7 +7,7 @@ import torch
 import torch.nn as nn
 
 if __name__ == "__main__":
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "001_base"))
 
 from base import NaiveTransformerModel
 
