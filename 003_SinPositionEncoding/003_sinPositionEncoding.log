@@ -1,0 +1,2 @@
+2026-12-20 14:45:39,843  device=cuda  params=109549056  total_steps=2107
+2026-12-20 14:45:40,193  flops: 789.18 MFLOPs/token (measured fwd+bwd, one microbatch)
