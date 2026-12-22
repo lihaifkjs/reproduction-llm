@@ -1,2 +1,260 @@
 2026-12-20 14:45:39,843  device=cuda  params=109549056  total_steps=2107
 2026-12-20 14:45:40,193  flops: 789.18 MFLOPs/token (measured fwd+bwd, one microbatch)
+2026-12-20 14:46:47,799  step 10/2107  loss 8.4865  acc 0.076  tok/s 38576  step/s 0.15  TFLOPs 30.44
+2026-12-20 14:47:54,712  step 20/2107  loss 8.5597  acc 0.061  tok/s 39177  step/s 0.15  TFLOPs 30.92
+2026-12-20 14:48:59,220  step 30/2107  loss 8.4572  acc 0.057  tok/s 40638  step/s 0.16  TFLOPs 32.07
+2026-12-20 14:50:00,906  step 40/2107  loss 8.3121  acc 0.080  tok/s 42497  step/s 0.16  TFLOPs 33.54
+2026-12-20 14:51:02,730  step 50/2107  loss 8.4558  acc 0.089  tok/s 42402  step/s 0.16  TFLOPs 33.46
+2026-12-20 14:52:04,740  step 60/2107  loss 8.3886  acc 0.087  tok/s 42275  step/s 0.16  TFLOPs 33.36
+2026-12-20 14:53:06,939  step 70/2107  loss 8.3214  acc 0.090  tok/s 42153  step/s 0.16  TFLOPs 33.27
+2026-12-20 14:54:09,124  step 80/2107  loss 8.2714  acc 0.091  tok/s 42155  step/s 0.16  TFLOPs 33.27
+2026-12-20 14:55:11,483  step 90/2107  loss 8.1502  acc 0.103  tok/s 42038  step/s 0.16  TFLOPs 33.18
+2026-12-20 14:56:13,798  step 100/2107  loss 7.9749  acc 0.086  tok/s 42068  step/s 0.16  TFLOPs 33.20
+2026-12-20 14:56:13,828  step 100/2107  val_loss 8.1501  ppl 3463.70  val_acc 0.086
+2026-12-20 14:56:14,923  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 100
+2026-12-20 14:57:17,274  step 110/2107  loss 8.0238  acc 0.103  tok/s 41299  step/s 0.16  TFLOPs 32.59
+2026-12-20 14:58:19,702  step 120/2107  loss 8.0204  acc 0.098  tok/s 41991  step/s 0.16  TFLOPs 33.14
+2026-12-20 14:59:22,154  step 130/2107  loss 7.9594  acc 0.104  tok/s 41977  step/s 0.16  TFLOPs 33.13
+2026-12-20 15:00:24,585  step 140/2107  loss 7.9265  acc 0.093  tok/s 41989  step/s 0.16  TFLOPs 33.14
+2026-12-20 15:01:27,057  step 150/2107  loss 7.9165  acc 0.096  tok/s 41963  step/s 0.16  TFLOPs 33.12
+2026-12-20 15:02:29,538  step 160/2107  loss 7.7229  acc 0.099  tok/s 41956  step/s 0.16  TFLOPs 33.11
+2026-12-20 15:03:32,046  step 170/2107  loss 7.7715  acc 0.096  tok/s 41938  step/s 0.16  TFLOPs 33.10
+2026-12-20 15:04:34,555  step 180/2107  loss 7.8394  acc 0.098  tok/s 41937  step/s 0.16  TFLOPs 33.10
+2026-12-20 15:05:37,064  step 190/2107  loss 7.7558  acc 0.098  tok/s 41937  step/s 0.16  TFLOPs 33.10
+2026-12-20 15:06:39,538  step 200/2107  loss 7.6749  acc 0.104  tok/s 41961  step/s 0.16  TFLOPs 33.12
+2026-12-20 15:06:39,569  step 200/2107  val_loss 7.8028  ppl 2447.36  val_acc 0.094
+2026-12-20 15:06:40,731  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 200
+2026-12-20 15:07:43,150  step 210/2107  loss 7.8261  acc 0.090  tok/s 41210  step/s 0.16  TFLOPs 32.52
+2026-12-20 15:08:45,592  step 220/2107  loss 7.6427  acc 0.093  tok/s 41982  step/s 0.16  TFLOPs 33.13
+2026-12-20 15:09:48,054  step 230/2107  loss 7.5602  acc 0.115  tok/s 41969  step/s 0.16  TFLOPs 33.12
+2026-12-20 15:10:50,517  step 240/2107  loss 7.7447  acc 0.085  tok/s 41968  step/s 0.16  TFLOPs 33.12
+2026-12-20 15:11:52,996  step 250/2107  loss 7.5187  acc 0.112  tok/s 41958  step/s 0.16  TFLOPs 33.11
+2026-12-20 15:12:55,421  step 260/2107  loss 7.5448  acc 0.106  tok/s 41994  step/s 0.16  TFLOPs 33.14
+2026-12-20 15:14:01,432  step 270/2107  loss 7.5026  acc 0.107  tok/s 39713  step/s 0.15  TFLOPs 31.34
+2026-12-20 15:15:03,270  step 280/2107  loss 7.2757  acc 0.122  tok/s 42392  step/s 0.16  TFLOPs 33.46
+2026-12-20 15:16:05,125  step 290/2107  loss 7.3048  acc 0.115  tok/s 42381  step/s 0.16  TFLOPs 33.45
+2026-12-20 15:17:06,939  step 300/2107  loss 7.4395  acc 0.106  tok/s 42409  step/s 0.16  TFLOPs 33.47
+2026-12-20 15:17:06,969  step 300/2107  val_loss 7.4363  ppl 1696.38  val_acc 0.097
+2026-12-20 15:17:08,124  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 300
+2026-12-20 15:18:09,994  step 310/2107  loss 7.3841  acc 0.109  tok/s 41574  step/s 0.16  TFLOPs 32.81
+2026-12-20 15:19:11,889  step 320/2107  loss 7.2538  acc 0.123  tok/s 42353  step/s 0.16  TFLOPs 33.42
+2026-12-20 15:20:13,789  step 330/2107  loss 7.2816  acc 0.121  tok/s 42350  step/s 0.16  TFLOPs 33.42
+2026-12-20 15:21:15,727  step 340/2107  loss 7.2041  acc 0.117  tok/s 42323  step/s 0.16  TFLOPs 33.40
+2026-12-20 15:22:17,584  step 350/2107  loss 7.3943  acc 0.104  tok/s 42379  step/s 0.16  TFLOPs 33.45
+2026-12-20 15:23:19,446  step 360/2107  loss 7.1139  acc 0.118  tok/s 42377  step/s 0.16  TFLOPs 33.44
+2026-12-20 15:24:21,361  step 370/2107  loss 6.9857  acc 0.125  tok/s 42340  step/s 0.16  TFLOPs 33.41
+2026-12-20 15:25:23,143  step 380/2107  loss 7.1231  acc 0.113  tok/s 42431  step/s 0.16  TFLOPs 33.49
+2026-12-20 15:26:24,945  step 390/2107  loss 7.1029  acc 0.115  tok/s 42417  step/s 0.16  TFLOPs 33.47
+2026-12-20 15:27:26,799  step 400/2107  loss 7.0301  acc 0.120  tok/s 42381  step/s 0.16  TFLOPs 33.45
+2026-12-20 15:27:26,830  step 400/2107  val_loss 7.0412  ppl 1142.78  val_acc 0.111
+2026-12-20 15:27:27,955  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 400
+2026-12-20 15:28:29,880  step 410/2107  loss 6.9009  acc 0.121  tok/s 41558  step/s 0.16  TFLOPs 32.80
+2026-12-20 15:29:31,748  step 420/2107  loss 6.9406  acc 0.123  tok/s 42372  step/s 0.16  TFLOPs 33.44
+2026-12-20 15:30:33,571  step 430/2107  loss 7.0754  acc 0.091  tok/s 42402  step/s 0.16  TFLOPs 33.46
+2026-12-20 15:31:35,456  step 440/2107  loss 6.8697  acc 0.132  tok/s 42360  step/s 0.16  TFLOPs 33.43
+2026-12-20 15:32:37,363  step 450/2107  loss 6.9685  acc 0.113  tok/s 42345  step/s 0.16  TFLOPs 33.42
+2026-12-20 15:33:39,294  step 460/2107  loss 6.8909  acc 0.124  tok/s 42329  step/s 0.16  TFLOPs 33.41
+2026-12-20 15:34:41,160  step 470/2107  loss 6.7674  acc 0.127  tok/s 42374  step/s 0.16  TFLOPs 33.44
+2026-12-20 15:35:43,040  step 480/2107  loss 6.6667  acc 0.118  tok/s 42364  step/s 0.16  TFLOPs 33.43
+2026-12-20 15:36:44,913  step 490/2107  loss 6.5225  acc 0.133  tok/s 42368  step/s 0.16  TFLOPs 33.44
+2026-12-20 15:37:46,742  step 500/2107  loss 6.6858  acc 0.122  tok/s 42399  step/s 0.16  TFLOPs 33.46
+2026-12-20 15:37:46,772  step 500/2107  val_loss 6.6529  ppl 775.01  val_acc 0.119
+2026-12-20 15:37:47,877  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 500
+2026-12-20 15:38:49,594  step 510/2107  loss 6.6859  acc 0.130  tok/s 41708  step/s 0.16  TFLOPs 32.92
+2026-12-20 15:39:51,303  step 520/2107  loss 6.7441  acc 0.125  tok/s 42481  step/s 0.16  TFLOPs 33.53
+2026-12-20 15:40:53,024  step 530/2107  loss 6.4094  acc 0.139  tok/s 42473  step/s 0.16  TFLOPs 33.52
+2026-12-20 15:41:54,754  step 540/2107  loss 6.4715  acc 0.145  tok/s 42467  step/s 0.16  TFLOPs 33.51
+2026-12-20 15:42:56,516  step 550/2107  loss 6.6276  acc 0.127  tok/s 42444  step/s 0.16  TFLOPs 33.50
+2026-12-20 15:43:58,332  step 560/2107  loss 6.5005  acc 0.132  tok/s 42407  step/s 0.16  TFLOPs 33.47
+2026-12-20 15:45:00,129  step 570/2107  loss 6.3600  acc 0.144  tok/s 42421  step/s 0.16  TFLOPs 33.48
+2026-12-20 15:46:01,887  step 580/2107  loss 6.4628  acc 0.130  tok/s 42447  step/s 0.16  TFLOPs 33.50
+2026-12-20 15:47:03,623  step 590/2107  loss 6.5150  acc 0.135  tok/s 42463  step/s 0.16  TFLOPs 33.51
+2026-12-20 15:48:05,420  step 600/2107  loss 6.0641  acc 0.141  tok/s 42421  step/s 0.16  TFLOPs 33.48
+2026-12-20 15:48:05,450  step 600/2107  val_loss 6.4029  ppl 603.59  val_acc 0.125
+2026-12-20 15:48:06,555  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 600
+2026-12-20 15:49:08,316  step 610/2107  loss 6.3593  acc 0.146  tok/s 41679  step/s 0.16  TFLOPs 32.89
+2026-12-20 15:50:10,051  step 620/2107  loss 6.3972  acc 0.145  tok/s 42463  step/s 0.16  TFLOPs 33.51
+2026-12-20 15:51:11,779  step 630/2107  loss 6.4904  acc 0.132  tok/s 42468  step/s 0.16  TFLOPs 33.52
+2026-12-20 15:52:13,484  step 640/2107  loss 6.2801  acc 0.130  tok/s 42484  step/s 0.16  TFLOPs 33.53
+2026-12-20 15:53:15,136  step 650/2107  loss 6.1857  acc 0.148  tok/s 42521  step/s 0.16  TFLOPs 33.56
+2026-12-20 15:54:16,827  step 660/2107  loss 6.2801  acc 0.135  tok/s 42493  step/s 0.16  TFLOPs 33.54
+2026-12-20 15:55:18,553  step 670/2107  loss 6.1601  acc 0.146  tok/s 42469  step/s 0.16  TFLOPs 33.52
+2026-12-20 15:56:20,313  step 680/2107  loss 6.2211  acc 0.143  tok/s 42446  step/s 0.16  TFLOPs 33.50
+2026-12-20 15:57:22,006  step 690/2107  loss 6.3098  acc 0.133  tok/s 42492  step/s 0.16  TFLOPs 33.53
+2026-12-20 15:58:23,716  step 700/2107  loss 5.9883  acc 0.156  tok/s 42481  step/s 0.16  TFLOPs 33.52
+2026-12-20 15:58:23,746  step 700/2107  val_loss 6.0940  ppl 443.17  val_acc 0.142
+2026-12-20 15:58:24,855  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 700
+2026-12-20 15:59:26,511  step 710/2107  loss 6.1655  acc 0.144  tok/s 41747  step/s 0.16  TFLOPs 32.95
+2026-12-20 16:00:28,144  step 720/2107  loss 6.3271  acc 0.133  tok/s 42533  step/s 0.16  TFLOPs 33.57
+2026-12-20 16:01:29,848  step 730/2107  loss 6.0555  acc 0.150  tok/s 42484  step/s 0.16  TFLOPs 33.53
+2026-12-20 16:02:31,533  step 740/2107  loss 5.7121  acc 0.177  tok/s 42497  step/s 0.16  TFLOPs 33.54
+2026-12-20 16:03:33,232  step 750/2107  loss 6.2077  acc 0.140  tok/s 42488  step/s 0.16  TFLOPs 33.53
+2026-12-20 16:04:34,877  step 760/2107  loss 6.0751  acc 0.156  tok/s 42524  step/s 0.16  TFLOPs 33.56
+2026-12-20 16:05:36,484  step 770/2107  loss 6.2072  acc 0.141  tok/s 42552  step/s 0.16  TFLOPs 33.58
+2026-12-20 16:06:38,137  step 780/2107  loss 5.9762  acc 0.152  tok/s 42519  step/s 0.16  TFLOPs 33.56
+2026-12-20 16:07:39,809  step 790/2107  loss 5.9695  acc 0.151  tok/s 42506  step/s 0.16  TFLOPs 33.55
+2026-12-20 16:08:41,472  step 800/2107  loss 5.8468  acc 0.157  tok/s 42513  step/s 0.16  TFLOPs 33.55
+2026-12-20 16:08:41,503  step 800/2107  val_loss 5.8802  ppl 357.87  val_acc 0.151
+2026-12-20 16:08:42,594  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 800
+2026-12-20 16:09:44,309  step 810/2107  loss 5.9614  acc 0.168  tok/s 41718  step/s 0.16  TFLOPs 32.92
+2026-12-20 16:10:45,982  step 820/2107  loss 5.7510  acc 0.159  tok/s 42506  step/s 0.16  TFLOPs 33.55
+2026-12-20 16:11:47,627  step 830/2107  loss 5.8399  acc 0.158  tok/s 42525  step/s 0.16  TFLOPs 33.56
+2026-12-20 16:12:49,331  step 840/2107  loss 5.8973  acc 0.159  tok/s 42485  step/s 0.16  TFLOPs 33.53
+2026-12-20 16:13:51,036  step 850/2107  loss 6.0505  acc 0.157  tok/s 42484  step/s 0.16  TFLOPs 33.53
+2026-12-20 16:14:52,699  step 860/2107  loss 5.8940  acc 0.151  tok/s 42512  step/s 0.16  TFLOPs 33.55
+2026-12-20 16:15:54,422  step 870/2107  loss 6.0012  acc 0.157  tok/s 42471  step/s 0.16  TFLOPs 33.52
+2026-12-20 16:16:56,171  step 880/2107  loss 5.8097  acc 0.164  tok/s 42454  step/s 0.16  TFLOPs 33.50
+2026-12-20 16:17:57,889  step 890/2107  loss 5.6966  acc 0.171  tok/s 42474  step/s 0.16  TFLOPs 33.52
+2026-12-20 16:18:59,570  step 900/2107  loss 5.4825  acc 0.184  tok/s 42501  step/s 0.16  TFLOPs 33.54
+2026-12-20 16:18:59,600  step 900/2107  val_loss 5.6642  ppl 288.35  val_acc 0.164
+2026-12-20 16:19:00,714  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 900
+2026-12-20 16:20:02,258  step 910/2107  loss 5.6971  acc 0.177  tok/s 41818  step/s 0.16  TFLOPs 33.00
+2026-12-20 16:21:03,915  step 920/2107  loss 5.6354  acc 0.178  tok/s 42516  step/s 0.16  TFLOPs 33.55
+2026-12-20 16:22:05,551  step 930/2107  loss 5.6700  acc 0.177  tok/s 42531  step/s 0.16  TFLOPs 33.56
+2026-12-20 16:23:07,172  step 940/2107  loss 5.6688  acc 0.182  tok/s 42543  step/s 0.16  TFLOPs 33.57
+2026-12-20 16:24:08,898  step 950/2107  loss 5.6196  acc 0.188  tok/s 42469  step/s 0.16  TFLOPs 33.52
+2026-12-20 16:25:10,605  step 960/2107  loss 5.5044  acc 0.183  tok/s 42482  step/s 0.16  TFLOPs 33.53
+2026-12-20 16:26:12,282  step 970/2107  loss 5.3634  acc 0.196  tok/s 42503  step/s 0.16  TFLOPs 33.54
+2026-12-20 16:27:13,923  step 980/2107  loss 5.5119  acc 0.183  tok/s 42527  step/s 0.16  TFLOPs 33.56
+2026-12-20 16:28:15,570  step 990/2107  loss 5.5433  acc 0.187  tok/s 42524  step/s 0.16  TFLOPs 33.56
+2026-12-20 16:29:17,185  step 1000/2107  loss 5.7922  acc 0.175  tok/s 42546  step/s 0.16  TFLOPs 33.58
+2026-12-20 16:29:17,215  step 1000/2107  val_loss 5.4878  ppl 241.73  val_acc 0.180
+2026-12-20 16:29:18,315  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1000
+2026-12-20 16:30:19,855  step 1010/2107  loss 5.7410  acc 0.166  tok/s 41830  step/s 0.16  TFLOPs 33.01
+2026-12-20 16:31:21,331  step 1020/2107  loss 5.3727  acc 0.208  tok/s 42642  step/s 0.16  TFLOPs 33.65
+2026-12-20 16:32:22,803  step 1030/2107  loss 5.5976  acc 0.182  tok/s 42645  step/s 0.16  TFLOPs 33.65
+2026-12-20 16:33:24,286  step 1040/2107  loss 5.5345  acc 0.184  tok/s 42636  step/s 0.16  TFLOPs 33.65
+2026-12-20 16:34:25,841  step 1050/2107  loss 5.3562  acc 0.208  tok/s 42587  step/s 0.16  TFLOPs 33.61
+2026-12-20 16:35:27,408  step 1060/2107  loss 5.5433  acc 0.180  tok/s 42579  step/s 0.16  TFLOPs 33.60
+2026-12-20 16:36:28,951  step 1070/2107  loss 5.4665  acc 0.190  tok/s 42596  step/s 0.16  TFLOPs 33.62
+2026-12-20 16:37:30,415  step 1080/2107  loss 5.6642  acc 0.177  tok/s 42650  step/s 0.16  TFLOPs 33.66
+2026-12-20 16:38:31,945  step 1090/2107  loss 5.4074  acc 0.191  tok/s 42604  step/s 0.16  TFLOPs 33.62
+2026-12-20 16:39:33,432  step 1100/2107  loss 5.3700  acc 0.198  tok/s 42635  step/s 0.16  TFLOPs 33.65
+2026-12-20 16:39:33,463  step 1100/2107  val_loss 5.2845  ppl 197.25  val_acc 0.191
+2026-12-20 16:39:34,577  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1100
+2026-12-20 16:40:36,442  step 1110/2107  loss 5.6390  acc 0.181  tok/s 41603  step/s 0.16  TFLOPs 32.83
+2026-12-20 16:41:43,066  step 1120/2107  loss 5.1232  acc 0.215  tok/s 39347  step/s 0.15  TFLOPs 31.05
+2026-12-20 16:42:48,972  step 1130/2107  loss 5.3130  acc 0.201  tok/s 39776  step/s 0.15  TFLOPs 31.39
+2026-12-20 16:43:50,378  step 1140/2107  loss 5.3650  acc 0.207  tok/s 42691  step/s 0.16  TFLOPs 33.69
+2026-12-20 16:44:51,799  step 1150/2107  loss 5.0440  acc 0.243  tok/s 42679  step/s 0.16  TFLOPs 33.68
+2026-12-20 16:45:53,252  step 1160/2107  loss 5.5158  acc 0.189  tok/s 42659  step/s 0.16  TFLOPs 33.67
+2026-12-20 16:46:54,729  step 1170/2107  loss 5.2114  acc 0.219  tok/s 42641  step/s 0.16  TFLOPs 33.65
+2026-12-20 16:47:56,118  step 1180/2107  loss 5.0986  acc 0.231  tok/s 42702  step/s 0.16  TFLOPs 33.70
+2026-12-20 16:48:57,486  step 1190/2107  loss 5.1705  acc 0.213  tok/s 42717  step/s 0.16  TFLOPs 33.71
+2026-12-20 16:49:58,908  step 1200/2107  loss 5.1374  acc 0.208  tok/s 42679  step/s 0.16  TFLOPs 33.68
+2026-12-20 16:49:58,940  step 1200/2107  val_loss 5.1184  ppl 167.07  val_acc 0.213
+2026-12-20 16:49:59,954  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1200
+2026-12-20 16:51:01,360  step 1210/2107  loss 5.1763  acc 0.216  tok/s 41976  step/s 0.16  TFLOPs 33.13
+2026-12-20 16:52:02,770  step 1220/2107  loss 5.2422  acc 0.214  tok/s 42688  step/s 0.16  TFLOPs 33.69
+2026-12-20 16:53:04,523  step 1230/2107  loss 5.4801  acc 0.204  tok/s 42451  step/s 0.16  TFLOPs 33.50
+2026-12-20 16:54:12,472  step 1240/2107  loss 5.4380  acc 0.206  tok/s 38579  step/s 0.15  TFLOPs 30.45
+2026-12-20 16:55:14,552  step 1250/2107  loss 5.2040  acc 0.236  tok/s 42227  step/s 0.16  TFLOPs 33.32
+2026-12-20 16:56:11,670  step 1260/2107  loss 5.2146  acc 0.231  tok/s 45896  step/s 0.18  TFLOPs 36.22
+2026-12-20 16:57:08,698  step 1270/2107  loss 5.4102  acc 0.211  tok/s 45968  step/s 0.18  TFLOPs 36.28
+2026-12-20 16:58:05,697  step 1280/2107  loss 5.0732  acc 0.232  tok/s 45991  step/s 0.18  TFLOPs 36.30
+2026-12-20 16:59:02,596  step 1290/2107  loss 4.9300  acc 0.249  tok/s 46072  step/s 0.18  TFLOPs 36.36
+2026-12-20 16:59:59,572  step 1300/2107  loss 5.1488  acc 0.226  tok/s 46010  step/s 0.18  TFLOPs 36.31
+2026-12-20 16:59:59,600  step 1300/2107  val_loss 4.9794  ppl 145.39  val_acc 0.230
+2026-12-20 17:00:00,630  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1300
+2026-12-20 17:00:57,476  step 1310/2107  loss 5.0626  acc 0.217  tok/s 45273  step/s 0.17  TFLOPs 35.73
+2026-12-20 17:01:54,385  step 1320/2107  loss 4.9841  acc 0.241  tok/s 46065  step/s 0.18  TFLOPs 36.35
+2026-12-20 17:02:51,186  step 1330/2107  loss 5.1945  acc 0.221  tok/s 46151  step/s 0.18  TFLOPs 36.42
+2026-12-20 17:03:47,945  step 1340/2107  loss 4.5481  acc 0.297  tok/s 46187  step/s 0.18  TFLOPs 36.45
+2026-12-20 17:04:44,814  step 1350/2107  loss 5.0179  acc 0.228  tok/s 46096  step/s 0.18  TFLOPs 36.38
+2026-12-20 17:05:41,624  step 1360/2107  loss 5.0937  acc 0.226  tok/s 46144  step/s 0.18  TFLOPs 36.42
+2026-12-20 17:06:38,525  step 1370/2107  loss 5.0397  acc 0.238  tok/s 46070  step/s 0.18  TFLOPs 36.36
+2026-12-20 17:07:35,405  step 1380/2107  loss 5.0775  acc 0.229  tok/s 46087  step/s 0.18  TFLOPs 36.37
+2026-12-20 17:08:32,119  step 1390/2107  loss 4.8417  acc 0.247  tok/s 46223  step/s 0.18  TFLOPs 36.48
+2026-12-20 17:09:28,982  step 1400/2107  loss 5.0645  acc 0.236  tok/s 46101  step/s 0.18  TFLOPs 36.38
+2026-12-20 17:09:29,010  step 1400/2107  val_loss 4.8896  ppl 132.90  val_acc 0.238
+2026-12-20 17:09:30,037  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1400
+2026-12-20 17:10:26,779  step 1410/2107  loss 5.1395  acc 0.207  tok/s 45357  step/s 0.17  TFLOPs 35.79
+2026-12-20 17:11:23,694  step 1420/2107  loss 5.0671  acc 0.244  tok/s 46059  step/s 0.18  TFLOPs 36.35
+2026-12-20 17:12:20,559  step 1430/2107  loss 5.1464  acc 0.228  tok/s 46100  step/s 0.18  TFLOPs 36.38
+2026-12-20 17:13:17,515  step 1440/2107  loss 5.0416  acc 0.242  tok/s 46026  step/s 0.18  TFLOPs 36.32
+2026-12-20 17:14:14,506  step 1450/2107  loss 4.9943  acc 0.241  tok/s 45997  step/s 0.18  TFLOPs 36.30
+2026-12-20 17:15:11,349  step 1460/2107  loss 4.9680  acc 0.246  tok/s 46118  step/s 0.18  TFLOPs 36.40
+2026-12-20 17:16:08,133  step 1470/2107  loss 5.1474  acc 0.236  tok/s 46166  step/s 0.18  TFLOPs 36.43
+2026-12-20 17:17:04,985  step 1480/2107  loss 4.9421  acc 0.250  tok/s 46110  step/s 0.18  TFLOPs 36.39
+2026-12-20 17:18:02,018  step 1490/2107  loss 5.0045  acc 0.240  tok/s 45964  step/s 0.18  TFLOPs 36.27
+2026-12-20 17:18:58,915  step 1500/2107  loss 5.0332  acc 0.241  tok/s 46073  step/s 0.18  TFLOPs 36.36
+2026-12-20 17:18:58,943  step 1500/2107  val_loss 4.8036  ppl 121.95  val_acc 0.250
+2026-12-20 17:18:59,964  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1500
+2026-12-20 23:18:00,592  device=cuda  params=109549056  total_steps=2107
+2026-12-20 23:18:01,260  resumed from E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1500
+2026-12-20 23:18:01,758  flops: 789.18 MFLOPs/token (measured fwd+bwd, one microbatch)
+2026-12-20 23:18:59,759  step 1510/2107  loss 5.1763  acc 0.227  tok/s 44812  step/s 0.17  TFLOPs 35.36
+2026-12-20 23:19:56,727  step 1520/2107  loss 4.7475  acc 0.267  tok/s 46015  step/s 0.18  TFLOPs 36.31
+2026-12-20 23:20:53,716  step 1530/2107  loss 5.0010  acc 0.241  tok/s 46000  step/s 0.18  TFLOPs 36.30
+2026-12-20 23:21:50,517  step 1540/2107  loss 5.0053  acc 0.239  tok/s 46152  step/s 0.18  TFLOPs 36.42
+2026-12-20 23:22:47,482  step 1550/2107  loss 5.0884  acc 0.229  tok/s 46019  step/s 0.18  TFLOPs 36.32
+2026-12-20 23:23:44,389  step 1560/2107  loss 4.8865  acc 0.241  tok/s 46065  step/s 0.18  TFLOPs 36.35
+2026-12-20 23:24:41,531  step 1570/2107  loss 5.2069  acc 0.236  tok/s 45876  step/s 0.18  TFLOPs 36.20
+2026-12-20 23:25:38,551  step 1580/2107  loss 4.6330  acc 0.271  tok/s 45974  step/s 0.18  TFLOPs 36.28
+2026-12-20 23:26:35,693  step 1590/2107  loss 4.8937  acc 0.254  tok/s 45877  step/s 0.18  TFLOPs 36.21
+2026-12-20 23:27:32,865  step 1600/2107  loss 4.5366  acc 0.267  tok/s 45852  step/s 0.17  TFLOPs 36.19
+2026-12-20 23:27:32,892  step 1600/2107  val_loss 4.7531  ppl 115.94  val_acc 0.252
+2026-12-20 23:27:34,007  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1600
+2026-12-20 23:28:30,959  step 1610/2107  loss 4.7925  acc 0.252  tok/s 45124  step/s 0.17  TFLOPs 35.61
+2026-12-20 23:29:28,028  step 1620/2107  loss 4.9657  acc 0.246  tok/s 45935  step/s 0.18  TFLOPs 36.25
+2026-12-20 23:30:25,154  step 1630/2107  loss 4.9834  acc 0.246  tok/s 45889  step/s 0.18  TFLOPs 36.22
+2026-12-20 23:31:22,289  step 1640/2107  loss 4.8008  acc 0.244  tok/s 45882  step/s 0.18  TFLOPs 36.21
+2026-12-20 23:32:19,512  step 1650/2107  loss 4.8496  acc 0.254  tok/s 45811  step/s 0.17  TFLOPs 36.15
+2026-12-20 23:33:16,600  step 1660/2107  loss 4.4452  acc 0.281  tok/s 45920  step/s 0.18  TFLOPs 36.24
+2026-12-20 23:34:13,701  step 1670/2107  loss 4.6891  acc 0.261  tok/s 45908  step/s 0.18  TFLOPs 36.23
+2026-12-20 23:35:10,788  step 1680/2107  loss 5.0503  acc 0.261  tok/s 45920  step/s 0.18  TFLOPs 36.24
+2026-12-20 23:36:07,781  step 1690/2107  loss 4.6674  acc 0.267  tok/s 45997  step/s 0.18  TFLOPs 36.30
+2026-12-20 23:37:04,986  step 1700/2107  loss 4.9234  acc 0.254  tok/s 45826  step/s 0.17  TFLOPs 36.16
+2026-12-20 23:37:05,012  step 1700/2107  val_loss 4.7093  ppl 110.98  val_acc 0.260
+2026-12-20 23:37:06,097  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1700
+2026-12-20 23:38:03,170  step 1710/2107  loss 4.8337  acc 0.261  tok/s 45054  step/s 0.17  TFLOPs 35.56
+2026-12-20 23:39:00,498  step 1720/2107  loss 4.5712  acc 0.280  tok/s 45727  step/s 0.17  TFLOPs 36.09
+2026-12-20 23:39:57,584  step 1730/2107  loss 4.8287  acc 0.239  tok/s 45922  step/s 0.18  TFLOPs 36.24
+2026-12-20 23:40:54,747  step 1740/2107  loss 5.2630  acc 0.238  tok/s 45859  step/s 0.17  TFLOPs 36.19
+2026-12-20 23:41:52,066  step 1750/2107  loss 4.8525  acc 0.258  tok/s 45735  step/s 0.17  TFLOPs 36.09
+2026-12-20 23:42:49,191  step 1760/2107  loss 4.6924  acc 0.262  tok/s 45890  step/s 0.18  TFLOPs 36.22
+2026-12-20 23:43:46,471  step 1770/2107  loss 5.1801  acc 0.232  tok/s 45765  step/s 0.17  TFLOPs 36.12
+2026-12-20 23:44:43,716  step 1780/2107  loss 4.8919  acc 0.250  tok/s 45793  step/s 0.17  TFLOPs 36.14
+2026-12-20 23:45:40,968  step 1790/2107  loss 4.8253  acc 0.248  tok/s 45789  step/s 0.17  TFLOPs 36.14
+2026-12-20 23:46:38,096  step 1800/2107  loss 4.8432  acc 0.238  tok/s 45887  step/s 0.18  TFLOPs 36.21
+2026-12-20 23:46:38,123  step 1800/2107  val_loss 4.6774  ppl 107.49  val_acc 0.259
+2026-12-20 23:46:39,197  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1800
+2026-12-20 23:47:36,304  step 1810/2107  loss 5.0268  acc 0.239  tok/s 45036  step/s 0.17  TFLOPs 35.54
+2026-12-20 23:48:33,707  step 1820/2107  loss 4.5584  acc 0.288  tok/s 45668  step/s 0.17  TFLOPs 36.04
+2026-12-20 23:49:30,921  step 1830/2107  loss 4.9476  acc 0.254  tok/s 45818  step/s 0.17  TFLOPs 36.16
+2026-12-20 23:50:28,235  step 1840/2107  loss 4.8354  acc 0.250  tok/s 45738  step/s 0.17  TFLOPs 36.10
+2026-12-20 23:51:25,502  step 1850/2107  loss 5.0470  acc 0.234  tok/s 45776  step/s 0.17  TFLOPs 36.13
+2026-12-20 23:52:22,860  step 1860/2107  loss 4.8320  acc 0.237  tok/s 45703  step/s 0.17  TFLOPs 36.07
+2026-12-20 23:53:20,080  step 1870/2107  loss 4.8065  acc 0.250  tok/s 45813  step/s 0.17  TFLOPs 36.16
+2026-12-20 23:54:17,404  step 1880/2107  loss 4.9995  acc 0.250  tok/s 45730  step/s 0.17  TFLOPs 36.09
+2026-12-20 23:55:14,550  step 1890/2107  loss 5.0364  acc 0.229  tok/s 45873  step/s 0.17  TFLOPs 36.20
+2026-12-20 23:56:11,464  step 1900/2107  loss 4.9123  acc 0.245  tok/s 46060  step/s 0.18  TFLOPs 36.35
+2026-12-20 23:56:11,491  step 1900/2107  val_loss 4.6579  ppl 105.41  val_acc 0.267
+2026-12-20 23:56:12,569  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 1900
+2026-12-20 23:57:09,712  step 1910/2107  loss 4.7236  acc 0.256  tok/s 45006  step/s 0.17  TFLOPs 35.52
+2026-12-20 23:58:06,818  step 1920/2107  loss 4.7433  acc 0.263  tok/s 45904  step/s 0.18  TFLOPs 36.23
+2026-12-20 23:59:04,188  step 1930/2107  loss 4.8850  acc 0.241  tok/s 45693  step/s 0.17  TFLOPs 36.06
+2026-12-21 00:00:01,400  step 1940/2107  loss 5.1472  acc 0.231  tok/s 45821  step/s 0.17  TFLOPs 36.16
+2026-12-21 00:00:58,505  step 1950/2107  loss 5.1217  acc 0.226  tok/s 45905  step/s 0.18  TFLOPs 36.23
+2026-12-21 00:01:55,843  step 1960/2107  loss 4.8102  acc 0.257  tok/s 45719  step/s 0.17  TFLOPs 36.08
+2026-12-21 00:02:53,091  step 1970/2107  loss 4.8237  acc 0.258  tok/s 45791  step/s 0.17  TFLOPs 36.14
+2026-12-21 00:03:50,216  step 1980/2107  loss 4.8351  acc 0.247  tok/s 45890  step/s 0.18  TFLOPs 36.22
+2026-12-21 00:04:47,301  step 1990/2107  loss 4.5305  acc 0.277  tok/s 45921  step/s 0.18  TFLOPs 36.24
+2026-12-21 00:05:44,469  step 2000/2107  loss 4.6903  acc 0.261  tok/s 45855  step/s 0.17  TFLOPs 36.19
+2026-12-21 00:05:44,496  step 2000/2107  val_loss 4.6422  ppl 103.78  val_acc 0.267
+2026-12-21 00:05:45,536  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 2000
+2026-12-21 00:06:42,375  step 2010/2107  loss 4.9675  acc 0.242  tok/s 45271  step/s 0.17  TFLOPs 35.73
+2026-12-21 00:07:39,555  step 2020/2107  loss 4.9400  acc 0.247  tok/s 45845  step/s 0.17  TFLOPs 36.18
+2026-12-21 00:08:36,697  step 2030/2107  loss 4.5282  acc 0.287  tok/s 45877  step/s 0.18  TFLOPs 36.21
+2026-12-21 00:09:33,796  step 2040/2107  loss 4.5627  acc 0.272  tok/s 45910  step/s 0.18  TFLOPs 36.23
+2026-12-21 00:10:31,026  step 2050/2107  loss 4.8045  acc 0.258  tok/s 45806  step/s 0.17  TFLOPs 36.15
+2026-12-21 00:11:28,279  step 2060/2107  loss 4.7559  acc 0.258  tok/s 45786  step/s 0.17  TFLOPs 36.13
+2026-12-21 00:12:25,503  step 2070/2107  loss 4.5633  acc 0.290  tok/s 45811  step/s 0.17  TFLOPs 36.15
+2026-12-21 00:13:22,656  step 2080/2107  loss 4.7621  acc 0.259  tok/s 45868  step/s 0.17  TFLOPs 36.20
+2026-12-21 00:14:19,810  step 2090/2107  loss 4.9730  acc 0.243  tok/s 45866  step/s 0.17  TFLOPs 36.20
+2026-12-21 00:15:16,884  step 2100/2107  loss 4.5743  acc 0.256  tok/s 45931  step/s 0.18  TFLOPs 36.25
+2026-12-21 00:15:16,910  step 2100/2107  val_loss 4.6260  ppl 102.10  val_acc 0.269
+2026-12-21 00:15:17,989  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 2100
+2026-12-21 00:15:58,276  step 2107/2107  loss 4.9720  acc 0.246  tok/s 44333  step/s 0.17  TFLOPs 34.99
+2026-12-21 00:15:58,303  step 2107/2107  val_loss 4.6259  ppl 102.09  val_acc 0.270
+2026-12-21 00:15:59,337  checkpoint saved: E:\reproduction\003_SinPositionEncoding\checkpoints\pretrain.ckpt  step 2107
