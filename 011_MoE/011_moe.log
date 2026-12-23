@@ -11,7 +11,7 @@
 2026-12-19 10:16:33,753  step 90/2107  loss 8.1455  acc 0.108  tok/s 29918  step/s 0.11  TFLOPs 23.62
 2026-12-19 10:18:01,471  step 100/2107  loss 7.9646  acc 0.087  tok/s 29885  step/s 0.11  TFLOPs 23.59
 2026-12-19 10:18:01,521  step 100/2107  val_loss 8.0555  ppl 3151.18  val_acc 0.085
-2026-12-19 10:18:04,058  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 100
+2026-12-19 10:18:04,058  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 100
 2026-12-19 10:19:31,685  step 110/2107  loss 8.0132  acc 0.104  tok/s 29058  step/s 0.11  TFLOPs 22.94
 2026-12-19 10:20:59,104  step 120/2107  loss 8.0360  acc 0.097  tok/s 29987  step/s 0.11  TFLOPs 23.67
 2026-12-19 10:22:26,887  step 130/2107  loss 7.9301  acc 0.104  tok/s 29863  step/s 0.11  TFLOPs 23.57
@@ -23,7 +23,7 @@
 2026-12-19 10:31:12,569  step 190/2107  loss 7.7751  acc 0.102  tok/s 29944  step/s 0.11  TFLOPs 23.64
 2026-12-19 10:32:40,211  step 200/2107  loss 7.6978  acc 0.112  tok/s 29911  step/s 0.11  TFLOPs 23.61
 2026-12-19 10:32:40,262  step 200/2107  val_loss 7.7387  ppl 2295.43  val_acc 0.094
-2026-12-19 10:32:42,979  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 200
+2026-12-19 10:32:42,979  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 200
 2026-12-19 10:34:10,928  step 210/2107  loss 7.8513  acc 0.092  tok/s 28897  step/s 0.11  TFLOPs 22.81
 2026-12-19 10:35:38,549  step 220/2107  loss 7.6250  acc 0.094  tok/s 29918  step/s 0.11  TFLOPs 23.62
 2026-12-19 10:37:06,058  step 230/2107  loss 7.5675  acc 0.114  tok/s 29956  step/s 0.11  TFLOPs 23.65
@@ -35,7 +35,7 @@
 2026-12-19 10:45:52,783  step 290/2107  loss 7.2493  acc 0.119  tok/s 29815  step/s 0.11  TFLOPs 23.54
 2026-12-19 10:47:20,443  step 300/2107  loss 7.4128  acc 0.107  tok/s 29905  step/s 0.11  TFLOPs 23.61
 2026-12-19 10:47:20,496  step 300/2107  val_loss 7.3102  ppl 1495.41  val_acc 0.101
-2026-12-19 10:47:23,183  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 300
+2026-12-19 10:47:23,183  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 300
 2026-12-19 10:48:51,075  step 310/2107  loss 7.3482  acc 0.106  tok/s 28924  step/s 0.11  TFLOPs 22.83
 2026-12-19 10:50:18,928  step 320/2107  loss 7.2131  acc 0.128  tok/s 29839  step/s 0.11  TFLOPs 23.56
 2026-12-19 10:51:46,771  step 330/2107  loss 7.2478  acc 0.120  tok/s 29842  step/s 0.11  TFLOPs 23.56
@@ -47,7 +47,7 @@
 2026-12-19 11:00:34,332  step 390/2107  loss 7.0551  acc 0.118  tok/s 29765  step/s 0.11  TFLOPs 23.50
 2026-12-19 11:02:02,335  step 400/2107  loss 6.9404  acc 0.123  tok/s 29788  step/s 0.11  TFLOPs 23.52
 2026-12-19 11:02:02,389  step 400/2107  val_loss 6.8555  ppl 949.13  val_acc 0.112
-2026-12-19 11:02:05,074  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 400
+2026-12-19 11:02:05,074  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 400
 2026-12-19 11:03:33,196  step 410/2107  loss 6.9092  acc 0.126  tok/s 28851  step/s 0.11  TFLOPs 22.78
 2026-12-19 11:05:01,289  step 420/2107  loss 6.8788  acc 0.132  tok/s 29758  step/s 0.11  TFLOPs 23.49
 2026-12-19 11:06:29,316  step 430/2107  loss 7.0193  acc 0.093  tok/s 29780  step/s 0.11  TFLOPs 23.51
@@ -59,7 +59,7 @@
 2026-12-19 11:15:17,383  step 490/2107  loss 6.3914  acc 0.146  tok/s 29817  step/s 0.11  TFLOPs 23.54
 2026-12-19 11:16:45,405  step 500/2107  loss 6.5783  acc 0.127  tok/s 29782  step/s 0.11  TFLOPs 23.51
 2026-12-19 11:16:45,456  step 500/2107  val_loss 6.4612  ppl 639.82  val_acc 0.125
-2026-12-19 11:16:48,167  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 500
+2026-12-19 11:16:48,167  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 500
 2026-12-19 11:18:16,261  step 510/2107  loss 6.6425  acc 0.137  tok/s 28853  step/s 0.11  TFLOPs 22.78
 2026-12-19 11:19:44,285  step 520/2107  loss 6.7063  acc 0.126  tok/s 29781  step/s 0.11  TFLOPs 23.51
 2026-12-19 11:21:12,345  step 530/2107  loss 6.3426  acc 0.149  tok/s 29769  step/s 0.11  TFLOPs 23.50
@@ -71,7 +71,7 @@
 2026-12-19 11:30:00,791  step 590/2107  loss 6.4122  acc 0.142  tok/s 29761  step/s 0.11  TFLOPs 23.49
 2026-12-19 11:31:28,746  step 600/2107  loss 5.9288  acc 0.156  tok/s 29804  step/s 0.11  TFLOPs 23.53
 2026-12-19 11:31:28,798  step 600/2107  val_loss 6.1838  ppl 484.85  val_acc 0.134
-2026-12-19 11:31:31,526  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 600
+2026-12-19 11:31:31,526  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 600
 2026-12-19 11:32:59,588  step 610/2107  loss 6.2716  acc 0.146  tok/s 28857  step/s 0.11  TFLOPs 22.78
 2026-12-19 11:34:27,486  step 620/2107  loss 6.2683  acc 0.155  tok/s 29824  step/s 0.11  TFLOPs 23.54
 2026-12-19 11:35:55,524  step 630/2107  loss 6.4037  acc 0.135  tok/s 29776  step/s 0.11  TFLOPs 23.51
@@ -83,7 +83,7 @@
 2026-12-19 11:44:43,334  step 690/2107  loss 6.2030  acc 0.145  tok/s 29793  step/s 0.11  TFLOPs 23.52
 2026-12-19 11:46:11,250  step 700/2107  loss 5.8253  acc 0.170  tok/s 29818  step/s 0.11  TFLOPs 23.54
 2026-12-19 11:46:11,302  step 700/2107  val_loss 5.8615  ppl 351.24  val_acc 0.156
-2026-12-19 11:46:13,980  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 700
+2026-12-19 11:46:13,980  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 700
 2026-12-19 11:47:42,149  step 710/2107  loss 6.0532  acc 0.152  tok/s 28839  step/s 0.11  TFLOPs 22.77
 2026-12-19 11:49:10,152  step 720/2107  loss 6.2233  acc 0.149  tok/s 29788  step/s 0.11  TFLOPs 23.51
 2026-12-19 11:50:38,063  step 730/2107  loss 5.9226  acc 0.164  tok/s 29819  step/s 0.11  TFLOPs 23.54
@@ -95,7 +95,7 @@
 2026-12-19 11:59:26,157  step 790/2107  loss 5.7953  acc 0.166  tok/s 29780  step/s 0.11  TFLOPs 23.51
 2026-12-19 12:00:54,180  step 800/2107  loss 5.7358  acc 0.170  tok/s 29782  step/s 0.11  TFLOPs 23.51
 2026-12-19 12:00:54,229  step 800/2107  val_loss 5.6206  ppl 276.04  val_acc 0.167
-2026-12-19 12:00:56,917  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 800
+2026-12-19 12:00:56,917  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 800
 2026-12-19 12:02:25,098  step 810/2107  loss 5.8135  acc 0.182  tok/s 28833  step/s 0.11  TFLOPs 22.76
 2026-12-19 12:03:53,105  step 820/2107  loss 5.5426  acc 0.179  tok/s 29787  step/s 0.11  TFLOPs 23.51
 2026-12-19 12:05:21,117  step 830/2107  loss 5.6645  acc 0.176  tok/s 29785  step/s 0.11  TFLOPs 23.51
@@ -107,7 +107,7 @@
 2026-12-19 12:14:09,445  step 890/2107  loss 5.5468  acc 0.186  tok/s 29772  step/s 0.11  TFLOPs 23.50
 2026-12-19 12:15:37,435  step 900/2107  loss 5.3346  acc 0.198  tok/s 29792  step/s 0.11  TFLOPs 23.52
 2026-12-19 12:15:37,487  step 900/2107  val_loss 5.4162  ppl 225.01  val_acc 0.178
-2026-12-19 12:15:40,183  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 900
+2026-12-19 12:15:40,183  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 900
 2026-12-19 12:17:08,203  step 910/2107  loss 5.5293  acc 0.192  tok/s 28881  step/s 0.11  TFLOPs 22.80
 2026-12-19 12:18:36,174  step 920/2107  loss 5.4551  acc 0.198  tok/s 29799  step/s 0.11  TFLOPs 23.52
 2026-12-19 12:20:04,154  step 930/2107  loss 5.5269  acc 0.197  tok/s 29796  step/s 0.11  TFLOPs 23.52
@@ -119,7 +119,7 @@
 2026-12-19 12:28:51,980  step 990/2107  loss 5.3500  acc 0.207  tok/s 29785  step/s 0.11  TFLOPs 23.51
 2026-12-19 12:30:19,923  step 1000/2107  loss 5.6204  acc 0.204  tok/s 29809  step/s 0.11  TFLOPs 23.53
 2026-12-19 12:30:19,974  step 1000/2107  val_loss 5.2091  ppl 182.92  val_acc 0.194
-2026-12-19 12:30:22,633  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1000
+2026-12-19 12:30:22,633  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1000
 2026-12-19 12:31:50,735  step 1010/2107  loss 5.6275  acc 0.179  tok/s 28867  step/s 0.11  TFLOPs 22.79
 2026-12-19 12:33:18,682  step 1020/2107  loss 5.1947  acc 0.231  tok/s 29807  step/s 0.11  TFLOPs 23.53
 2026-12-19 12:34:46,733  step 1030/2107  loss 5.4168  acc 0.207  tok/s 29772  step/s 0.11  TFLOPs 23.50
@@ -131,7 +131,7 @@
 2026-12-19 12:43:34,644  step 1090/2107  loss 5.2283  acc 0.220  tok/s 29813  step/s 0.11  TFLOPs 23.53
 2026-12-19 12:45:02,646  step 1100/2107  loss 5.2083  acc 0.225  tok/s 29788  step/s 0.11  TFLOPs 23.51
 2026-12-19 12:45:02,696  step 1100/2107  val_loss 5.0353  ppl 153.74  val_acc 0.213
-2026-12-19 12:45:05,417  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1100
+2026-12-19 12:45:05,417  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1100
 2026-12-19 12:46:33,718  step 1110/2107  loss 5.5048  acc 0.192  tok/s 28784  step/s 0.11  TFLOPs 22.72
 2026-12-19 12:48:01,736  step 1120/2107  loss 4.8339  acc 0.270  tok/s 29783  step/s 0.11  TFLOPs 23.51
 2026-12-19 12:49:29,819  step 1130/2107  loss 5.1849  acc 0.215  tok/s 29761  step/s 0.11  TFLOPs 23.49
@@ -143,7 +143,7 @@
 2026-12-19 12:58:18,202  step 1190/2107  loss 4.9987  acc 0.242  tok/s 29789  step/s 0.11  TFLOPs 23.52
 2026-12-19 12:59:46,274  step 1200/2107  loss 4.9879  acc 0.228  tok/s 29765  step/s 0.11  TFLOPs 23.50
 2026-12-19 12:59:46,326  step 1200/2107  val_loss 4.8915  ppl 133.15  val_acc 0.229
-2026-12-19 12:59:48,916  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1200
+2026-12-19 12:59:48,916  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1200
 2026-12-19 13:01:17,687  step 1210/2107  loss 4.9687  acc 0.238  tok/s 28677  step/s 0.11  TFLOPs 22.64
 2026-12-19 13:02:45,759  step 1220/2107  loss 5.0805  acc 0.234  tok/s 29765  step/s 0.11  TFLOPs 23.50
 2026-12-19 13:04:13,893  step 1230/2107  loss 5.3592  acc 0.212  tok/s 29744  step/s 0.11  TFLOPs 23.48
@@ -155,7 +155,7 @@
 2026-12-19 13:13:02,707  step 1290/2107  loss 4.8125  acc 0.266  tok/s 29766  step/s 0.11  TFLOPs 23.50
 2026-12-19 13:14:30,719  step 1300/2107  loss 4.9495  acc 0.244  tok/s 29785  step/s 0.11  TFLOPs 23.51
 2026-12-19 13:14:30,772  step 1300/2107  val_loss 4.7557  ppl 116.25  val_acc 0.251
-2026-12-19 13:14:33,511  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1300
+2026-12-19 13:14:33,511  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1300
 2026-12-19 13:16:01,965  step 1310/2107  loss 4.9053  acc 0.244  tok/s 28729  step/s 0.11  TFLOPs 22.68
 2026-12-19 13:17:30,049  step 1320/2107  loss 4.8293  acc 0.267  tok/s 29761  step/s 0.11  TFLOPs 23.49
 2026-12-19 13:18:58,094  step 1330/2107  loss 5.0474  acc 0.242  tok/s 29774  step/s 0.11  TFLOPs 23.50
@@ -167,7 +167,7 @@
 2026-12-19 13:27:46,312  step 1390/2107  loss 4.6842  acc 0.275  tok/s 29807  step/s 0.11  TFLOPs 23.53
 2026-12-19 13:29:14,392  step 1400/2107  loss 4.9107  acc 0.255  tok/s 29762  step/s 0.11  TFLOPs 23.49
 2026-12-19 13:29:14,442  step 1400/2107  val_loss 4.6724  ppl 106.96  val_acc 0.257
-2026-12-19 13:29:17,106  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1400
+2026-12-19 13:29:17,106  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1400
 2026-12-19 13:30:45,364  step 1410/2107  loss 4.9930  acc 0.229  tok/s 28816  step/s 0.11  TFLOPs 22.75
 2026-12-19 13:32:13,374  step 1420/2107  loss 4.9245  acc 0.256  tok/s 29786  step/s 0.11  TFLOPs 23.51
 2026-12-19 13:33:41,393  step 1430/2107  loss 4.9856  acc 0.257  tok/s 29783  step/s 0.11  TFLOPs 23.51
@@ -179,7 +179,7 @@
 2026-12-19 13:42:29,830  step 1490/2107  loss 4.8726  acc 0.258  tok/s 29777  step/s 0.11  TFLOPs 23.51
 2026-12-19 13:44:02,480  step 1500/2107  loss 4.8706  acc 0.270  tok/s 28294  step/s 0.11  TFLOPs 22.34
 2026-12-19 13:44:02,536  step 1500/2107  val_loss 4.5764  ppl 97.17  val_acc 0.272
-2026-12-19 13:44:05,333  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1500
+2026-12-19 13:44:05,333  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1500
 2026-12-19 13:45:37,426  step 1510/2107  loss 4.6640  acc 0.266  tok/s 27610  step/s 0.11  TFLOPs 21.80
 2026-12-19 13:47:09,274  step 1520/2107  loss 4.6926  acc 0.265  tok/s 28541  step/s 0.11  TFLOPs 22.53
 2026-12-19 13:48:41,235  step 1530/2107  loss 4.8808  acc 0.263  tok/s 28506  step/s 0.11  TFLOPs 22.50
@@ -191,7 +191,7 @@
 2026-12-19 13:57:51,816  step 1590/2107  loss 4.6025  acc 0.276  tok/s 28587  step/s 0.11  TFLOPs 22.57
 2026-12-19 13:59:23,541  step 1600/2107  loss 4.8585  acc 0.247  tok/s 28579  step/s 0.11  TFLOPs 22.56
 2026-12-19 13:59:23,596  step 1600/2107  val_loss 4.5178  ppl 91.63  val_acc 0.281
-2026-12-19 13:59:26,315  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1600
+2026-12-19 13:59:26,315  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1600
 2026-12-19 14:00:58,183  step 1610/2107  loss 5.0051  acc 0.253  tok/s 27698  step/s 0.11  TFLOPs 21.87
 2026-12-19 14:02:30,091  step 1620/2107  loss 5.0973  acc 0.245  tok/s 28522  step/s 0.11  TFLOPs 22.52
 2026-12-19 14:04:01,938  step 1630/2107  loss 4.5614  acc 0.278  tok/s 28542  step/s 0.11  TFLOPs 22.53
@@ -203,7 +203,7 @@
 2026-12-19 14:13:13,158  step 1690/2107  loss 4.9383  acc 0.248  tok/s 28524  step/s 0.11  TFLOPs 22.52
 2026-12-19 14:14:45,059  step 1700/2107  loss 4.7325  acc 0.278  tok/s 28525  step/s 0.11  TFLOPs 22.52
 2026-12-19 14:14:45,115  step 1700/2107  val_loss 4.4842  ppl 88.61  val_acc 0.277
-2026-12-19 14:14:48,042  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1700
+2026-12-19 14:14:48,042  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1700
 2026-12-19 14:16:20,422  step 1710/2107  loss 4.6791  acc 0.258  tok/s 27489  step/s 0.10  TFLOPs 21.70
 2026-12-19 14:17:52,387  step 1720/2107  loss 4.7696  acc 0.280  tok/s 28505  step/s 0.11  TFLOPs 22.50
 2026-12-19 14:19:24,153  step 1730/2107  loss 4.5437  acc 0.299  tok/s 28567  step/s 0.11  TFLOPs 22.55
@@ -215,7 +215,7 @@
 2026-12-19 14:28:35,091  step 1790/2107  loss 4.8282  acc 0.263  tok/s 28557  step/s 0.11  TFLOPs 22.54
 2026-12-19 14:30:06,947  step 1800/2107  loss 4.3225  acc 0.313  tok/s 28539  step/s 0.11  TFLOPs 22.53
 2026-12-19 14:30:07,002  step 1800/2107  val_loss 4.4450  ppl 85.20  val_acc 0.287
-2026-12-19 14:30:09,855  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1800
+2026-12-19 14:30:09,855  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1800
 2026-12-19 14:31:41,781  step 1810/2107  loss 4.6143  acc 0.276  tok/s 27642  step/s 0.11  TFLOPs 21.82
 2026-12-19 14:33:13,672  step 1820/2107  loss 4.5903  acc 0.292  tok/s 28528  step/s 0.11  TFLOPs 22.52
 2026-12-19 14:34:45,508  step 1830/2107  loss 4.5864  acc 0.301  tok/s 28545  step/s 0.11  TFLOPs 22.53
@@ -227,7 +227,7 @@
 2026-12-19 14:43:55,824  step 1890/2107  loss 4.7153  acc 0.265  tok/s 28573  step/s 0.11  TFLOPs 22.56
 2026-12-19 14:45:27,745  step 1900/2107  loss 4.6195  acc 0.273  tok/s 28519  step/s 0.11  TFLOPs 22.51
 2026-12-19 14:45:27,802  step 1900/2107  val_loss 4.4207  ppl 83.15  val_acc 0.288
-2026-12-19 14:45:30,647  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 1900
+2026-12-19 14:45:30,647  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 1900
 2026-12-19 14:47:02,610  step 1910/2107  loss 4.5418  acc 0.287  tok/s 27633  step/s 0.11  TFLOPs 21.81
 2026-12-19 14:48:34,509  step 1920/2107  loss 4.6757  acc 0.272  tok/s 28525  step/s 0.11  TFLOPs 22.52
 2026-12-19 14:50:06,419  step 1930/2107  loss 4.6470  acc 0.279  tok/s 28522  step/s 0.11  TFLOPs 22.52
@@ -239,7 +239,7 @@
 2026-12-19 14:59:17,666  step 1990/2107  loss 4.6182  acc 0.273  tok/s 28499  step/s 0.11  TFLOPs 22.50
 2026-12-19 15:00:49,471  step 2000/2107  loss 4.7408  acc 0.281  tok/s 28555  step/s 0.11  TFLOPs 22.54
 2026-12-19 15:00:49,527  step 2000/2107  val_loss 4.4074  ppl 82.05  val_acc 0.292
-2026-12-19 15:00:52,277  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 2000
+2026-12-19 15:00:52,277  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 2000
 2026-12-19 15:02:24,223  step 2010/2107  loss 4.7791  acc 0.272  tok/s 27666  step/s 0.11  TFLOPs 21.84
 2026-12-19 15:03:56,058  step 2020/2107  loss 4.6439  acc 0.282  tok/s 28545  step/s 0.11  TFLOPs 22.53
 2026-12-19 15:05:27,869  step 2030/2107  loss 4.7457  acc 0.264  tok/s 28553  step/s 0.11  TFLOPs 22.54
@@ -251,7 +251,7 @@
 2026-12-19 15:14:38,776  step 2090/2107  loss 4.8553  acc 0.260  tok/s 28557  step/s 0.11  TFLOPs 22.54
 2026-12-19 15:16:10,366  step 2100/2107  loss 4.8658  acc 0.260  tok/s 28622  step/s 0.11  TFLOPs 22.59
 2026-12-19 15:16:10,420  step 2100/2107  val_loss 4.3928  ppl 80.87  val_acc 0.287
-2026-12-19 15:16:13,216  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 2100
+2026-12-19 15:16:13,216  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 2100
 2026-12-19 15:17:17,974  step 2107/2107  loss 4.8087  acc 0.274  tok/s 27142  step/s 0.10  TFLOPs 21.43
 2026-12-19 15:17:18,026  step 2107/2107  val_loss 4.3869  ppl 80.39  val_acc 0.287
-2026-12-19 15:17:20,808  checkpoint saved: E:\reproduction\009_MoE\checkpoints\pretrain.ckpt  step 2107
+2026-12-19 15:17:20,808  checkpoint saved: E:\reproduction\011_MoE\checkpoints\pretrain.ckpt  step 2107

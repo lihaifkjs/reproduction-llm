@@ -10,7 +10,7 @@
 2026-12-18 03:49:17,680  step 90/2107  loss 7.9191  acc 0.105
 2026-12-18 03:50:23,278  step 100/2107  loss 7.6320  acc 0.114
 2026-12-18 03:50:23,312  step 100/2107  val_loss 7.9360  ppl 2796.13  val_acc 0.093
-2026-12-18 03:50:24,291  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 100
+2026-12-18 03:50:24,291  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 100
 2026-12-18 03:51:29,831  step 110/2107  loss 7.7029  acc 0.113
 2026-12-18 03:52:35,409  step 120/2107  loss 7.7179  acc 0.111
 2026-12-18 03:53:41,037  step 130/2107  loss 7.5841  acc 0.117
@@ -22,7 +22,7 @@
 2026-12-18 04:00:14,767  step 190/2107  loss 7.2310  acc 0.112
 2026-12-18 04:01:20,356  step 200/2107  loss 7.0918  acc 0.125
 2026-12-18 04:01:20,389  step 200/2107  val_loss 7.2138  ppl 1358.06  val_acc 0.113
-2026-12-18 04:01:21,426  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 200
+2026-12-18 04:01:21,426  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 200
 2026-12-18 04:02:27,268  step 210/2107  loss 7.1984  acc 0.114
 2026-12-18 04:03:33,078  step 220/2107  loss 7.0206  acc 0.115
 2026-12-18 04:04:38,932  step 230/2107  loss 6.9659  acc 0.135
@@ -34,7 +34,7 @@
 2026-12-18 04:11:14,213  step 290/2107  loss 6.6149  acc 0.139
 2026-12-18 04:12:20,218  step 300/2107  loss 6.7380  acc 0.124
 2026-12-18 04:12:20,252  step 300/2107  val_loss 6.6814  ppl 797.44  val_acc 0.126
-2026-12-18 04:12:21,313  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 300
+2026-12-18 04:12:21,313  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 300
 2026-12-18 04:13:27,039  step 310/2107  loss 6.7296  acc 0.130
 2026-12-18 04:14:32,855  step 320/2107  loss 6.4822  acc 0.152
 2026-12-18 04:15:38,591  step 330/2107  loss 6.6313  acc 0.141
@@ -46,7 +46,7 @@
 2026-12-18 04:22:13,042  step 390/2107  loss 6.4362  acc 0.138
 2026-12-18 04:23:18,829  step 400/2107  loss 6.3772  acc 0.135
 2026-12-18 04:23:18,863  step 400/2107  val_loss 6.3178  ppl 554.33  val_acc 0.138
-2026-12-18 04:23:19,886  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 400
+2026-12-18 04:23:19,886  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 400
 2026-12-18 04:24:25,365  step 410/2107  loss 6.2097  acc 0.153
 2026-12-18 04:25:30,876  step 420/2107  loss 6.2398  acc 0.145
 2026-12-18 04:26:36,313  step 430/2107  loss 6.4251  acc 0.108
@@ -58,7 +58,7 @@
 2026-12-18 04:33:09,300  step 490/2107  loss 5.7137  acc 0.172
 2026-12-18 04:34:14,845  step 500/2107  loss 5.9341  acc 0.152
 2026-12-18 04:34:14,878  step 500/2107  val_loss 5.9909  ppl 399.76  val_acc 0.150
-2026-12-18 04:34:15,903  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 500
+2026-12-18 04:34:15,903  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 500
 2026-12-18 04:35:21,484  step 510/2107  loss 6.0038  acc 0.167
 2026-12-18 04:36:27,067  step 520/2107  loss 6.0872  acc 0.150
 2026-12-18 04:37:32,580  step 530/2107  loss 5.6691  acc 0.179
@@ -70,7 +70,7 @@
 2026-12-18 04:44:05,559  step 590/2107  loss 5.8242  acc 0.171
 2026-12-18 04:45:10,995  step 600/2107  loss 5.3830  acc 0.186
 2026-12-18 04:45:11,028  step 600/2107  val_loss 5.6476  ppl 283.60  val_acc 0.175
-2026-12-18 04:45:12,079  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 600
+2026-12-18 04:45:12,079  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 600
 2026-12-18 04:46:17,497  step 610/2107  loss 5.7024  acc 0.186
 2026-12-18 04:47:23,064  step 620/2107  loss 5.6160  acc 0.194
 2026-12-18 04:48:28,558  step 630/2107  loss 5.8150  acc 0.170
@@ -82,7 +82,7 @@
 2026-12-18 04:55:01,801  step 690/2107  loss 5.5679  acc 0.188
 2026-12-18 04:56:07,460  step 700/2107  loss 5.1335  acc 0.224
 2026-12-18 04:56:07,493  step 700/2107  val_loss 5.2777  ppl 195.92  val_acc 0.208
-2026-12-18 04:56:08,516  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 700
+2026-12-18 04:56:08,516  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 700
 2026-12-18 04:57:13,889  step 710/2107  loss 5.4540  acc 0.203
 2026-12-18 04:58:19,237  step 720/2107  loss 5.5040  acc 0.202
 2026-12-18 04:59:24,675  step 730/2107  loss 5.3527  acc 0.216
@@ -94,7 +94,7 @@
 2026-12-18 05:05:57,626  step 790/2107  loss 5.2880  acc 0.204
 2026-12-18 05:07:03,322  step 800/2107  loss 5.1618  acc 0.223
 2026-12-18 05:07:03,355  step 800/2107  val_loss 5.0522  ppl 156.37  val_acc 0.237
-2026-12-18 05:07:04,364  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 800
+2026-12-18 05:07:04,364  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 800
 2026-12-18 05:08:09,797  step 810/2107  loss 5.2804  acc 0.229
 2026-12-18 05:09:15,191  step 820/2107  loss 4.7775  acc 0.266
 2026-12-18 05:10:20,519  step 830/2107  loss 5.0850  acc 0.222
@@ -106,7 +106,7 @@
 2026-12-18 05:16:52,744  step 890/2107  loss 4.8498  acc 0.260
 2026-12-18 05:17:58,285  step 900/2107  loss 4.7533  acc 0.258
 2026-12-18 05:17:58,319  step 900/2107  val_loss 4.8607  ppl 129.11  val_acc 0.251
-2026-12-18 05:17:59,358  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 900
+2026-12-18 05:17:59,358  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 900
 2026-12-18 05:19:04,787  step 910/2107  loss 4.9965  acc 0.239
 2026-12-18 05:20:10,157  step 920/2107  loss 4.9712  acc 0.240
 2026-12-18 05:21:15,444  step 930/2107  loss 5.0298  acc 0.234
@@ -118,7 +118,7 @@
 2026-12-18 05:27:47,118  step 990/2107  loss 4.8798  acc 0.254
 2026-12-18 05:28:52,332  step 1000/2107  loss 5.1265  acc 0.248
 2026-12-18 05:28:52,365  step 1000/2107  val_loss 4.7112  ppl 111.18  val_acc 0.267
-2026-12-18 05:28:53,412  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1000
+2026-12-18 05:28:53,412  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1000
 2026-12-18 05:29:58,728  step 1010/2107  loss 5.1002  acc 0.233
 2026-12-18 05:31:04,111  step 1020/2107  loss 4.6257  acc 0.295
 2026-12-18 05:32:09,568  step 1030/2107  loss 4.9598  acc 0.245
@@ -130,7 +130,7 @@
 2026-12-18 05:38:42,039  step 1090/2107  loss 4.8330  acc 0.256
 2026-12-18 05:39:47,623  step 1100/2107  loss 4.7926  acc 0.250
 2026-12-18 05:39:47,656  step 1100/2107  val_loss 4.6069  ppl 100.17  val_acc 0.276
-2026-12-18 05:39:48,701  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1100
+2026-12-18 05:39:48,701  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1100
 2026-12-18 05:40:54,215  step 1110/2107  loss 5.0410  acc 0.234
 2026-12-18 05:41:59,595  step 1120/2107  loss 4.3760  acc 0.304
 2026-12-18 05:43:04,988  step 1130/2107  loss 4.7932  acc 0.257
@@ -142,7 +142,7 @@
 2026-12-18 05:49:37,490  step 1190/2107  loss 4.5903  acc 0.277
 2026-12-18 05:50:42,906  step 1200/2107  loss 4.6282  acc 0.253
 2026-12-18 05:50:42,939  step 1200/2107  val_loss 4.5204  ppl 91.87  val_acc 0.280
-2026-12-18 05:50:43,986  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1200
+2026-12-18 05:50:43,986  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1200
 2026-12-18 05:51:49,183  step 1210/2107  loss 4.6270  acc 0.268
 2026-12-18 05:52:54,317  step 1220/2107  loss 4.7019  acc 0.267
 2026-12-18 05:53:59,480  step 1230/2107  loss 4.9556  acc 0.246
@@ -154,7 +154,7 @@
 2026-12-18 06:00:30,275  step 1290/2107  loss 4.4419  acc 0.295
 2026-12-18 06:01:35,469  step 1300/2107  loss 4.6001  acc 0.267
 2026-12-18 06:01:35,503  step 1300/2107  val_loss 4.4491  ppl 85.55  val_acc 0.289
-2026-12-18 06:01:36,543  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1300
+2026-12-18 06:01:36,543  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1300
 2026-12-18 06:02:41,699  step 1310/2107  loss 4.5431  acc 0.268
 2026-12-18 06:03:46,876  step 1320/2107  loss 4.4746  acc 0.287
 2026-12-18 06:04:52,119  step 1330/2107  loss 4.7251  acc 0.261
@@ -166,7 +166,7 @@
 2026-12-18 06:11:23,209  step 1390/2107  loss 4.3219  acc 0.299
 2026-12-18 06:12:28,473  step 1400/2107  loss 4.6059  acc 0.269
 2026-12-18 06:12:28,507  step 1400/2107  val_loss 4.3789  ppl 79.75  val_acc 0.296
-2026-12-18 06:12:29,548  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1400
+2026-12-18 06:12:29,548  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1400
 2026-12-18 06:13:35,047  step 1410/2107  loss 4.6823  acc 0.253
 2026-12-18 06:14:40,527  step 1420/2107  loss 4.5915  acc 0.279
 2026-12-18 06:15:46,089  step 1430/2107  loss 4.6567  acc 0.275
@@ -178,7 +178,7 @@
 2026-12-18 06:22:19,583  step 1490/2107  loss 4.5886  acc 0.279
 2026-12-18 06:23:25,261  step 1500/2107  loss 4.5708  acc 0.277
 2026-12-18 06:23:25,294  step 1500/2107  val_loss 4.3358  ppl 76.39  val_acc 0.298
-2026-12-18 06:23:26,319  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1500
+2026-12-18 06:23:26,319  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1500
 2026-12-18 06:24:31,671  step 1510/2107  loss 4.3669  acc 0.289
 2026-12-18 06:25:37,110  step 1520/2107  loss 4.3837  acc 0.289
 2026-12-18 06:26:42,557  step 1530/2107  loss 4.6083  acc 0.278
@@ -190,7 +190,7 @@
 2026-12-18 06:33:15,226  step 1590/2107  loss 4.3032  acc 0.297
 2026-12-18 06:34:20,647  step 1600/2107  loss 4.6018  acc 0.261
 2026-12-18 06:34:20,679  step 1600/2107  val_loss 4.3143  ppl 74.76  val_acc 0.301
-2026-12-18 06:34:21,714  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1600
+2026-12-18 06:34:21,714  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1600
 2026-12-18 06:35:27,039  step 1610/2107  loss 4.6948  acc 0.271
 2026-12-18 06:36:32,341  step 1620/2107  loss 4.8503  acc 0.265
 2026-12-18 06:37:37,567  step 1630/2107  loss 4.3090  acc 0.296
@@ -202,7 +202,7 @@
 2026-12-18 06:44:09,777  step 1690/2107  loss 4.6816  acc 0.262
 2026-12-18 06:45:15,236  step 1700/2107  loss 4.4637  acc 0.294
 2026-12-18 06:45:15,270  step 1700/2107  val_loss 4.2678  ppl 71.36  val_acc 0.303
-2026-12-18 06:45:16,295  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1700
+2026-12-18 06:45:16,295  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1700
 2026-12-18 06:46:21,644  step 1710/2107  loss 4.4140  acc 0.281
 2026-12-18 06:47:27,034  step 1720/2107  loss 4.4989  acc 0.292
 2026-12-18 06:48:32,386  step 1730/2107  loss 4.2375  acc 0.314
@@ -214,7 +214,7 @@
 2026-12-18 06:55:04,403  step 1790/2107  loss 4.5807  acc 0.271
 2026-12-18 06:56:09,615  step 1800/2107  loss 4.0330  acc 0.329
 2026-12-18 06:56:09,648  step 1800/2107  val_loss 4.2573  ppl 70.62  val_acc 0.301
-2026-12-18 06:56:10,677  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1800
+2026-12-18 06:56:10,677  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1800
 2026-12-18 06:57:15,952  step 1810/2107  loss 4.3527  acc 0.297
 2026-12-18 06:58:21,125  step 1820/2107  loss 4.3063  acc 0.305
 2026-12-18 06:59:26,355  step 1830/2107  loss 4.2872  acc 0.320
@@ -226,7 +226,7 @@
 2026-12-18 07:05:58,559  step 1890/2107  loss 4.4614  acc 0.280
 2026-12-18 07:07:03,821  step 1900/2107  loss 4.3599  acc 0.280
 2026-12-18 07:07:03,855  step 1900/2107  val_loss 4.2413  ppl 69.50  val_acc 0.302
-2026-12-18 07:07:04,895  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 1900
+2026-12-18 07:07:04,895  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 1900
 2026-12-18 07:08:10,089  step 1910/2107  loss 4.2433  acc 0.313
 2026-12-18 07:09:15,392  step 1920/2107  loss 4.4444  acc 0.281
 2026-12-18 07:10:20,614  step 1930/2107  loss 4.3910  acc 0.292
@@ -238,7 +238,7 @@
 2026-12-18 07:16:52,866  step 1990/2107  loss 4.3678  acc 0.287
 2026-12-18 07:17:58,005  step 2000/2107  loss 4.4761  acc 0.297
 2026-12-18 07:17:58,038  step 2000/2107  val_loss 4.2222  ppl 68.18  val_acc 0.306
-2026-12-18 07:17:59,092  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 2000
+2026-12-18 07:17:59,092  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 2000
 2026-12-18 07:19:04,379  step 2010/2107  loss 4.5420  acc 0.282
 2026-12-18 07:20:09,655  step 2020/2107  loss 4.3843  acc 0.296
 2026-12-18 07:21:14,959  step 2030/2107  loss 4.5264  acc 0.277
@@ -250,7 +250,7 @@
 2026-12-18 07:27:47,070  step 2090/2107  loss 4.5879  acc 0.277
 2026-12-18 07:28:52,440  step 2100/2107  loss 4.5764  acc 0.283
 2026-12-18 07:28:52,472  step 2100/2107  val_loss 4.2200  ppl 68.03  val_acc 0.305
-2026-12-18 07:28:53,479  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 2100
+2026-12-18 07:28:53,479  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 2100
 2026-12-18 07:29:39,170  step 2107/2107  loss 4.5795  acc 0.290
 2026-12-18 07:29:39,204  step 2107/2107  val_loss 4.2182  ppl 67.91  val_acc 0.304
-2026-12-18 07:29:40,230  checkpoint saved: E:\reproduction\RoPE\checkpoints\pretrain.ckpt  step 2107
+2026-12-18 07:29:40,230  checkpoint saved: E:\reproduction\004_RoPE\checkpoints\pretrain.ckpt  step 2107
