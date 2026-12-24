@@ -126,7 +126,8 @@ class NaiveTransformerModel(nn.Module):
 def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
           grad_accum=64, steps=None, cfg=None,
           log_path="001_base/001_base_NaiveTransformerModel.log",
-          ckpt_path="001_base/checkpoints/pretrain.ckpt", resume=False):
+          ckpt_path="001_base/checkpoints/pretrain.ckpt", resume=False,
+          seed=42, random_val_split=False):
     """在 uint16 token 文件上预训练 NaiveTransformerModel。"""
     import logging
     from contextlib import nullcontext
@@ -146,7 +147,15 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
         raise FileNotFoundError(f"数据文件不存在: {data_path}")
     tokens = np.memmap(data_path, dtype=np.uint16, mode="r")
     n_val = int(len(tokens) * 0.01)
-    train_tokens, val_tokens = tokens[:-n_val], tokens[-n_val:]
+    if random_val_split:
+        # 该 seed 随机选一段连续 1% token 作 val；train 被挖成两段分别采样，避免跨段拼接
+        split_rng = np.random.default_rng(np.random.SeedSequence(seed).spawn(3)[0])
+        val_start = int(split_rng.integers(0, len(tokens) - n_val + 1))
+        train_tokens = [tokens[:val_start], tokens[val_start + n_val:]]
+        val_tokens = tokens[val_start:val_start + n_val]
+    else:
+        val_start = len(tokens) - n_val
+        train_tokens, val_tokens = tokens[:-n_val], tokens[-n_val:]
 
     if torch.cuda.is_available():
         device = torch.device("cuda")
@@ -161,19 +170,31 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
         return nullcontext()
 
     def get_batch(data, batch_size, rng):
-        starts = rng.integers(0, len(data) - seq_len, size=batch_size)
-        buf = np.stack([data[s:s + seq_len + 1] for s in starts]).astype(np.int64)
+        if not isinstance(data, list):
+            starts = rng.integers(0, len(data) - seq_len, size=batch_size)
+            buf = np.stack([data[s:s + seq_len + 1] for s in starts]).astype(np.int64)
+        else:
+            usable = np.array([len(s) - seq_len for s in data], dtype=np.float64)
+            weights = usable / usable.sum()
+            seg_idx = rng.choice(len(data), size=batch_size, p=weights)
+            starts = [int(rng.integers(0, int(usable[i]))) for i in seg_idx]
+            buf = np.stack([data[i][s:s + seq_len + 1]
+                            for i, s in zip(seg_idx, starts)]).astype(np.int64)
         x = torch.from_numpy(buf[:, :-1]).to(device)
         y = torch.from_numpy(buf[:, 1:]).to(device)
         return x, y
 
-    torch.manual_seed(42)
-    rng = np.random.default_rng(42)
+    torch.manual_seed(seed)
+    if random_val_split:
+        rng = np.random.default_rng(np.random.SeedSequence(seed).spawn(3)[1])
+    else:
+        rng = np.random.default_rng(seed)
     cfg = cfg or ModelConfig(max_seq_len=seq_len)
     model = NaiveTransformerModel(cfg).to(device)
     opt = torch.optim.AdamW(model.parameters(), lr=6e-4, betas=(0.9, 0.95),
                             weight_decay=0.1)
-    total_steps = steps or len(train_tokens) // (micro_batch * grad_accum * seq_len)
+    n_train = sum(len(s) for s in train_tokens) if isinstance(train_tokens, list) else len(train_tokens)
+    total_steps = steps or n_train // (micro_batch * grad_accum * seq_len)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, total_steps, eta_min=3e-5)
     vx, vy = get_batch(val_tokens, micro_batch, np.random.default_rng(0))
     out = Path(ckpt_path)
@@ -184,8 +205,9 @@ def train(data_path="data/tokens_for_pretrain.bin", seq_len=1024, micro_batch=4,
                     "scheduler": sched.state_dict(), "step": step}, out)
         log.info("checkpoint saved: %s  step %d", out, step)
 
-    log.info("device=%s  params=%d  total_steps=%d", device,
-             sum(p.numel() for p in model.parameters()), total_steps)
+    log.info("device=%s  seed=%s  params=%d  total_steps=%d  val_start=%d  val_len=%d",
+             device, seed, sum(p.numel() for p in model.parameters()), total_steps,
+             val_start, n_val)
     start_step = 0
     if resume:
         if not out.exists():
