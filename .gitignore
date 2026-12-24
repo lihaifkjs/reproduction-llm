@@ -15,3 +15,5 @@ __pycache__/
 
 # Training outputs (logs are kept as records)
 checkpoints/
+
+plots/
